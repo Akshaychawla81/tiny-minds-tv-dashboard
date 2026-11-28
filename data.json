@@ -2,8 +2,19 @@
   "channel": "Tiny Minds TV",
   "channel_url": "https://www.youtube.com/channel/UCExbCF8qTWh02gwafITxeQA",
   "schedule": "Daily at 9:00 AM IST",
-  "total_uploaded": 0,
-  "total_runs": 0,
-  "last_updated_ist": "2026-11-28 16:07:31 IST",
-  "uploads": []
+  "total_uploaded": 1,
+  "total_runs": 1,
+  "last_updated_ist": "2026-11-28 16:15:00 IST",
+  "uploads": [
+    {
+      "timestamp_ist": "2026-11-28 16:14:59 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "Tiny Minds TV",
+      "video_id": "QEausv4l58U",
+      "shorts_url": "https://youtube.com/shorts/QEausv4l58U",
+      "title": "The Dinosaur with a Built-in Trumpet! 🎺 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    }
+  ]
 }
