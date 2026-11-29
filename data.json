@@ -2,10 +2,20 @@
   "channel": "Tiny Minds TV",
   "channel_url": "https://www.youtube.com/channel/UCExbCF8qTWh02gwafITxeQA",
   "schedule": "Daily at 9:00 AM IST",
-  "total_uploaded": 2,
-  "total_runs": 2,
-  "last_updated_ist": "2026-11-29 00:06:14 IST",
+  "total_uploaded": 3,
+  "total_runs": 3,
+  "last_updated_ist": "2026-11-29 17:53:35 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-11-29 17:53:35 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "Tiny Minds TV",
+      "video_id": "foGrrf1SAVo",
+      "shorts_url": "https://youtube.com/shorts/foGrrf1SAVo",
+      "title": "Can Carrots Give You Super Night Vision? 🥕 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-11-29 00:01:59 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -29,114 +39,118 @@
   ],
   "trending_topics": [
     {
-      "video_id": "CL59g-OIUEM",
-      "title": "Can Charging Cable Shock Your Child #shorts #ytshorts #science #facts #shock #electricity #children",
-      "channel": "IT'S NEXUS",
-      "views": 528618,
+      "video_id": "mbhMLhl-9Yg",
+      "title": "Everything You Know About Sugar is Wrong ⚠️ #parenting #myths #science",
+      "channel": "Body Logic",
+      "views": 33742,
       "tags": [
-        "science facts",
-        "science shorts",
-        "electricity facts",
-        "electricity",
+        "child psychology",
+        "sugar high",
+        "placebo",
+        "parenting",
+        "where is my mind",
+        "running up that hill",
+        "psychology facts",
+        "placebo live"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "F2Y0wt2O-Zc",
+      "title": "Why daylight is the secret to healthy eyes #science #kidshealth",
+      "channel": "Body Logic",
+      "views": 29406,
+      "tags": [
+        "myopia",
+        "vision",
+        "optometrist",
+        "visionquest",
+        "avengers",
+        "fellowship",
+        "avengers doomsday",
+        "new rockstars"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "2GcfD9xVwpQ",
+      "title": "🥚 Does Eating Eggs Cause Early Periods in Girls? | Early Puberty Myth Busted!",
+      "channel": "DrShadabX",
+      "views": 5336,
+      "tags": [
+        "Dr Shadab",
+        "amaze",
+        "android app",
+        "biology",
+        "does egg cause early periods",
+        "early puberty in girls",
+        "eggs and early puberty",
+        "eggs cause early periods"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "M0HYsiFLQ8Y",
+      "title": "Does Sugar Make Kids Hyperactive? Science Says NO!",
+      "channel": "DBK official ",
+      "views": 1452,
+      "tags": [
+        "does sugar make kids hyper",
+        "kids hyperactive",
+        "myth busted",
+        "parenting myths",
+        "science explained",
+        "shorts",
+        "sugar myth"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "BbXljqiDx5E",
+      "title": "The 7-Year Gum Myth, Busted #shorts #science",
+      "channel": "Quixel Explains",
+      "views": 1444,
+      "tags": [],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "KIvgjj24jeo",
+      "title": "Does sugar make kids go wild?",
+      "channel": "Odd Records",
+      "views": 1273,
+      "tags": [
+        "myths",
+        "parenting",
         "science",
         "shorts",
-        "ytshorts",
-        "facts"
+        "sugar"
       ],
-      "query": "amazing science facts for kids #shorts"
+      "query": "kids science myth busted #shorts"
     },
     {
-      "video_id": "geCpuDpaUkI",
-      "title": "Sutli Bomb Kaise Phatta Hai? 💥😱 | 3D Animation #shorts #diwali",
-      "channel": "Hasan ali",
-      "views": 262300,
+      "video_id": "77orYEeCh1k",
+      "title": "\"Chashma Lagaoge To Number Badhega\" — Ye Galat Hai",
+      "channel": "Mr. MediMint",
+      "views": 1269,
+      "tags": [
+        "chashma lagane se number badhta hai kya",
+        "chashma pehenne ke nuksan myth",
+        "bachcho ki aankho ka number kaise kam kare",
+        "myopia kya hota hai hindi",
+        "lazy eye kya hota hai",
+        "eye power badhne ke karan",
+        "chashma lagana chahiye ya nahi",
+        "kids eye checkup signs hindi"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "ZywpXFBz7MA",
+      "title": "Coffee Does NOT Stunt Your Growth ☕ #shorts",
+      "channel": "StickTwist",
+      "views": 1224,
       "tags": [],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "xWtnqTWSVLA",
-      "title": "Why Does Brain Freeze Happen? 🥶🍦 | Funny Science Facts for Kids | Bobby & Zippy #cartoon #brainykids",
-      "channel": "Funzo Science World",
-      "views": 8860,
-      "tags": [],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "hJt93rjLElA",
-      "title": "Baadal Aasman Mein Kyun Tairte Hain? | Amazing Science Facts| #shorts",
-      "channel": "Tk Muslim Family",
-      "views": 2992,
-      "tags": [
-        "hindi cartoon",
-        "urdu cartoon",
-        "hindi dubbed movies",
-        "science Facts",
-        "educational learning videos",
-        "kids learning videos",
-        "kids videos",
-        "nursery rhymes"
-      ],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "j48P1baoXGY",
-      "title": "Chand Hamare Saath Saath Kyun Chalta Hai? 🌙 | Amazing Science Fact| #shorts",
-      "channel": "Tk Muslim Family",
-      "views": 2866,
-      "tags": [
-        "urdu cartoon",
-        "hindi cartoon",
-        "hindi dubbed movies",
-        "science Facts",
-        "educational learning videos",
-        "nursery rhymes",
-        "kids videos"
-      ],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "wQyeCa1kizU",
-      "title": "How Do Giant Ships Float on Water? 😱🚢 | Amazing Science Facts #shorts@FactoHolic",
-      "channel": "Night Vision",
-      "views": 2316,
-      "tags": [
-        "how giant ships float, how ships float on water, giant ship facts, ship science, amazing facts, interesting facts, science facts, facts in hindi, hindi facts, educational shorts, viral shorts, fact video, buoyancy, floating ships, FactoHolic"
-      ],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "eqY2VAq-s5o",
-      "title": "Twins Baby कैसे होते हैं? 👶👶 | How Are Twins Formed? | Amazing Science Facts #Shorts",
-      "channel": "Diagramora26",
-      "views": 2176,
-      "tags": [
-        "twins baby kaise hote hain",
-        "how twins are formed",
-        "twin pregnancy",
-        "identical twins",
-        "fraternal twins",
-        "twins baby formation",
-        "pregnancy science",
-        "biology facts in hindi"
-      ],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "2qL4ZyEbcLQ",
-      "title": "Moralminds Kids: सुबह का कोहरा कैसे बनता है? #shorts #बच्चों#fog #kohra #delhi #ytshorts",
-      "channel": "MoralMinds Kids",
-      "views": 1868,
-      "tags": [
-        "kids learning",
-        "kids education",
-        "moral stories for kids",
-        "educational videos for kids",
-        "kids stories",
-        "moral story",
-        "hindi moral stories",
-        "english stories for kids"
-      ],
-      "query": "amazing science facts for kids #shorts"
+      "query": "kids science myth busted #shorts"
     }
   ]
 }
