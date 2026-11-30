@@ -2,10 +2,20 @@
   "channel": "Tiny Minds TV",
   "channel_url": "https://www.youtube.com/channel/UCExbCF8qTWh02gwafITxeQA",
   "schedule": "Daily at 9:00 AM IST",
-  "total_uploaded": 3,
-  "total_runs": 3,
-  "last_updated_ist": "2026-11-29 17:53:35 IST",
+  "total_uploaded": 4,
+  "total_runs": 4,
+  "last_updated_ist": "2026-11-30 19:43:02 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-11-30 19:43:02 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "Tiny Minds TV",
+      "video_id": "i-SsEosojmY",
+      "shorts_url": "https://youtube.com/shorts/i-SsEosojmY",
+      "title": "Does Sugar REALLY Make You Hyper? 🍭 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-11-29 17:53:35 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -42,7 +52,7 @@
       "video_id": "mbhMLhl-9Yg",
       "title": "Everything You Know About Sugar is Wrong ⚠️ #parenting #myths #science",
       "channel": "Body Logic",
-      "views": 33742,
+      "views": 33752,
       "tags": [
         "child psychology",
         "sugar high",
@@ -59,7 +69,7 @@
       "video_id": "F2Y0wt2O-Zc",
       "title": "Why daylight is the secret to healthy eyes #science #kidshealth",
       "channel": "Body Logic",
-      "views": 29406,
+      "views": 29427,
       "tags": [
         "myopia",
         "vision",
@@ -76,7 +86,7 @@
       "video_id": "2GcfD9xVwpQ",
       "title": "🥚 Does Eating Eggs Cause Early Periods in Girls? | Early Puberty Myth Busted!",
       "channel": "DrShadabX",
-      "views": 5336,
+      "views": 5363,
       "tags": [
         "Dr Shadab",
         "amaze",
@@ -93,7 +103,7 @@
       "video_id": "M0HYsiFLQ8Y",
       "title": "Does Sugar Make Kids Hyperactive? Science Says NO!",
       "channel": "DBK official ",
-      "views": 1452,
+      "views": 1454,
       "tags": [
         "does sugar make kids hyper",
         "kids hyperactive",
@@ -102,6 +112,23 @@
         "science explained",
         "shorts",
         "sugar myth"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "hphAfEt4ZnY",
+      "title": "Five Second Rule!!  What Happens If You Drop a Snack? Myth BUSTED",
+      "channel": "Smarty Gantz",
+      "views": 1449,
+      "tags": [
+        "what happens if you drop your snack and grab it within five seconds",
+        "five second rule",
+        "5 second rule",
+        "is the five second rule true",
+        "is the 5 second rule real",
+        "five second rule myth",
+        "five second rule experiment",
+        "dropped food on the floor"
       ],
       "query": "kids science myth busted #shorts"
     },
@@ -117,30 +144,13 @@
       "video_id": "KIvgjj24jeo",
       "title": "Does sugar make kids go wild?",
       "channel": "Odd Records",
-      "views": 1273,
+      "views": 1272,
       "tags": [
         "myths",
         "parenting",
         "science",
         "shorts",
         "sugar"
-      ],
-      "query": "kids science myth busted #shorts"
-    },
-    {
-      "video_id": "77orYEeCh1k",
-      "title": "\"Chashma Lagaoge To Number Badhega\" — Ye Galat Hai",
-      "channel": "Mr. MediMint",
-      "views": 1269,
-      "tags": [
-        "chashma lagane se number badhta hai kya",
-        "chashma pehenne ke nuksan myth",
-        "bachcho ki aankho ka number kaise kam kare",
-        "myopia kya hota hai hindi",
-        "lazy eye kya hota hai",
-        "eye power badhne ke karan",
-        "chashma lagana chahiye ya nahi",
-        "kids eye checkup signs hindi"
       ],
       "query": "kids science myth busted #shorts"
     },
