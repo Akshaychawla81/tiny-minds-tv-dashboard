@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 4:45 PM IST",
-  "total_uploaded": 5,
-  "total_runs": 5,
-  "last_updated_ist": "2026-12-01 12:46:28 IST",
+  "total_uploaded": 6,
+  "total_runs": 6,
+  "last_updated_ist": "2026-12-01 13:07:24 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-01 13:07:24 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "K2Ic1-UKu38",
+      "shorts_url": "https://youtube.com/shorts/K2Ic1-UKu38",
+      "title": "The Secret Invisible Force of Magnets! 🧲 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-01 12:16:15 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -59,104 +69,106 @@
   ],
   "trending_topics": [
     {
-      "video_id": "CL59g-OIUEM",
-      "title": "Can Charging Cable Shock Your Child #shorts #ytshorts #science #facts #shock #electricity #children",
-      "channel": "IT'S NEXUS",
-      "views": 577867,
+      "video_id": "ZPJe3qislSk",
+      "title": "Train Tracks: How Things Work 🚆 #DidYouKnow #shorts",
+      "channel": "AreyKaise?",
+      "views": 1737,
       "tags": [
+        "AreyKaise",
+        "train tracks",
+        "engineering",
         "science facts",
-        "science shorts",
-        "electricity facts",
-        "electricity",
-        "science",
-        "shorts",
-        "ytshorts",
-        "facts"
+        "how things work",
+        "did you know",
+        "why train tracks have no gaps",
+        "why dont train tracks have gaps"
       ],
-      "query": "amazing science facts for kids #shorts"
+      "query": "how things work science for kids #shorts"
     },
     {
-      "video_id": "WnmDG4Mgjy0",
-      "title": "What Lives at the Bottom of the Ocean?! 😱🌊 Amazing Deep Sea Secrets! #Shorts #explore #sciencefacts",
-      "channel": "Kuhu Aur Gulli Ki Duniya",
-      "views": 19717,
+      "video_id": "QhPwmkjaRgM",
+      "title": "How Does a Washing Machine Clean Clothes? 🧺 | How Things Work | Science for Kids #shorts",
+      "channel": "KriShri.littleexplorers",
+      "views": 870,
+      "tags": [],
+      "query": "how things work science for kids #shorts"
+    },
+    {
+      "video_id": "ePT2grVXcrc",
+      "title": "Volcanoes and How They Work\\! 🌋 Science Explained for Kids #shorts",
+      "channel": "PixiClass",
+      "views": 39,
       "tags": [
-        "shorts",
-        "viral",
-        "trending",
-        "shorts feed",
-        "viral shorts",
-        "trending shorts",
-        "explore",
-        "science"
+        "volcano, what is a volcano, volcano eruption, how volcanoes work, magma and lava, difference between magma and lava, science for kids, kids learning, volcano for kids, earth science, simple science explained, educational videos for kids, volcano kya hota hai, volcano in urdu, volcano in hindi, science in urdu, science in hindi, pixiclass, pixi class, shorts, science shorts"
       ],
-      "query": "amazing science facts for kids #shorts"
+      "query": "how things work science for kids #shorts"
     },
     {
-      "video_id": "xWtnqTWSVLA",
-      "title": "Why Does Brain Freeze Happen? 🥶🍦 | Funny Science Facts for Kids | Bobby & Zippy #cartoon #brainykids",
-      "channel": "Funzo Toons World",
-      "views": 8871,
-      "tags": [],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "CRA5lluuMeI",
-      "title": "Why Does ICE Float on Water? 🧊😱 | Amazing Science Facts #shorts",
-      "channel": "WiggleGiggle Funzone TV",
-      "views": 2954,
-      "tags": [],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "m9RCiXg_bCY",
-      "title": "Tel Aur Paani Mix Kyun Nahi Hote? 🫗 Amazing Science Experiment for Kids #shorts#viral #youtubeshorts",
-      "channel": "little mind lantern",
-      "views": 1724,
+      "video_id": "VYFj3ftojgs",
+      "title": "How Do Magnets Stick? 🧲 #shorts",
+      "channel": "WonderWorks Kids",
+      "views": 28,
       "tags": [
-        "oil and water experiment",
-        "why oil and water don't mix",
-        "science experiments for kids",
-        "fun science for kids",
-        "educational shorts",
-        "little mind lantern",
-        "youtube shorts",
-        "polar and nonpolar molecules"
+        "how do magnets stick",
+        "magnets for kids",
+        "how magnets work for kids",
+        "magnet science for kids",
+        "how things work for kids",
+        "science for kids",
+        "educational videos for kids",
+        "kids learning videos"
       ],
-      "query": "amazing science facts for kids #shorts"
+      "query": "how things work science for kids #shorts"
     },
     {
-      "video_id": "7qp1SYXeYgg",
-      "title": "தண்ணீர் எப்படி ICE ஆக மாறுகிறது? 🧊 | How Water Freezes | Amazing Science in Tamil",
-      "channel": "Quicklex ",
-      "views": 1645,
+      "video_id": "mjowa5saOII",
+      "title": "The Magic of Magnets! How Do They Work?| Science for Kids #shorts",
+      "channel": "Mia & Tia’s Panda Playhouse",
+      "views": 8,
       "tags": [],
-      "query": "amazing science facts for kids #shorts"
+      "query": "how things work science for kids #shorts"
     },
     {
-      "video_id": "PGINYpfhfX8",
-      "title": "How Does Static Electricity Work? ⚡ | Amazing Science Experiment #Shorts",
-      "channel": "J C BOSE SCHOOL",
-      "views": 1643,
-      "tags": [],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
-      "video_id": "fB8_VAbPHRI",
-      "title": "Why Do We Get Brain Freeze? 🥶 | Funny Science Facts for Kids! #scienceforkids",
-      "channel": "Yashaa upadhyay ",
-      "views": 1475,
+      "video_id": "kL_THhbmo4I",
+      "title": "Why Does Popcorn POP? 🍿 The Science Explained! #Shorts",
+      "channel": "𝙆𝙉𝙊𝙒𝙇𝙀𝘿𝙂𝙀 𝙄𝙎 𝙂𝙊𝘿",
+      "views": 4,
       "tags": [
-        "brain freeze facts for kids",
-        "science facts for kids",
-        "why do we get brain freeze",
-        "kids science facts",
-        "why do we get brain freeze?",
-        "brain freeze science",
-        "fun science facts kids",
-        "brain freeze facts"
+        "Cooking science",
+        "Food science",
+        "Heat transfer",
+        "How it works",
+        "Science experiment",
+        "Science explained",
+        "Science facts",
+        "Science fun"
       ],
-      "query": "amazing science facts for kids #shorts"
+      "query": "how things work science for kids #shorts"
+    },
+    {
+      "video_id": "ynO9h21SOgk",
+      "title": "How Things Work & Everyday Science Quiz! 🌟 #Shorts",
+      "channel": "Little Quiz Club",
+      "views": 4,
+      "tags": [
+        "brain teasers for kids",
+        "educational video for kids",
+        "fun learning games",
+        "how things work & everyday science for kids",
+        "how things work & everyday science quiz",
+        "kids challenge",
+        "kids quiz",
+        "learn about how things work & everyday science"
+      ],
+      "query": "how things work science for kids #shorts"
+    },
+    {
+      "video_id": "Ls4QX05VtVg",
+      "title": "Fun Science Experiments for Kids! 🧪🦉🐉 #Shorts",
+      "channel": "Animo Verse",
+      "views": 0,
+      "tags": [],
+      "query": "how things work science for kids #shorts"
     }
   ]
 }
