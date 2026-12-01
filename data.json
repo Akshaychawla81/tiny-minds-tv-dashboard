@@ -1,10 +1,10 @@
 {
-  "channel": "Tiny Minds TV",
+  "channel": "PopZapScience",
   "channel_url": "https://www.youtube.com/channel/UCExbCF8qTWh02gwafITxeQA",
-  "schedule": "Daily at 9:00 AM IST",
+  "schedule": "Daily at 4:45 PM IST",
   "total_uploaded": 5,
   "total_runs": 5,
-  "last_updated_ist": "2026-12-01 12:16:16 IST",
+  "last_updated_ist": "2026-12-01 12:33:04 IST",
   "uploads": [
     {
       "timestamp_ist": "2026-12-01 12:16:15 IST",
@@ -62,7 +62,7 @@
       "video_id": "CL59g-OIUEM",
       "title": "Can Charging Cable Shock Your Child #shorts #ytshorts #science #facts #shock #electricity #children",
       "channel": "IT'S NEXUS",
-      "views": 578101,
+      "views": 577867,
       "tags": [
         "science facts",
         "science shorts",
@@ -72,6 +72,23 @@
         "shorts",
         "ytshorts",
         "facts"
+      ],
+      "query": "amazing science facts for kids #shorts"
+    },
+    {
+      "video_id": "WnmDG4Mgjy0",
+      "title": "What Lives at the Bottom of the Ocean?! 😱🌊 Amazing Deep Sea Secrets! #Shorts #explore #sciencefacts",
+      "channel": "Kuhu Aur Gulli Ki Duniya",
+      "views": 19717,
+      "tags": [
+        "shorts",
+        "viral",
+        "trending",
+        "shorts feed",
+        "viral shorts",
+        "trending shorts",
+        "explore",
+        "science"
       ],
       "query": "amazing science facts for kids #shorts"
     },
@@ -92,23 +109,6 @@
       "query": "amazing science facts for kids #shorts"
     },
     {
-      "video_id": "aUDYyHRMtf0",
-      "title": "Why the Perfect Bridge Failed  #viral #shorts #shortvideo #history #didyouknow #funny #sciencefacts",
-      "channel": "StorySphere -English",
-      "views": 1912,
-      "tags": [
-        "engineering",
-        "bridge",
-        "expansion joint",
-        "thermal expansion",
-        "why bridges have gaps",
-        "ka thunk",
-        "physics",
-        "science facts"
-      ],
-      "query": "amazing science facts for kids #shorts"
-    },
-    {
       "video_id": "m9RCiXg_bCY",
       "title": "Tel Aur Paani Mix Kyun Nahi Hote? 🫗 Amazing Science Experiment for Kids #shorts#viral #youtubeshorts",
       "channel": "little mind lantern",
@@ -126,28 +126,19 @@
       "query": "amazing science facts for kids #shorts"
     },
     {
-      "video_id": "PGINYpfhfX8",
-      "title": "How Does Static Electricity Work? ⚡ | Amazing Science Experiment #Shorts",
-      "channel": "J C BOSE SCHOOL",
-      "views": 1644,
+      "video_id": "7qp1SYXeYgg",
+      "title": "தண்ணீர் எப்படி ICE ஆக மாறுகிறது? 🧊 | How Water Freezes | Amazing Science in Tamil",
+      "channel": "Quicklex ",
+      "views": 1645,
       "tags": [],
       "query": "amazing science facts for kids #shorts"
     },
     {
-      "video_id": "WTcaRYXx3mU",
-      "title": "Washing Machine Kapde Kaise Saaf Karti Hai? 😱 | Amazing Science #Shorts #sciencefacts",
-      "channel": "Actual Wise ",
-      "views": 1484,
-      "tags": [
-        "amazing science",
-        "clean",
-        "clean clothes",
-        "cleaning hacks",
-        "detergent action",
-        "detergent power",
-        "dry cleaning",
-        "earth"
-      ],
+      "video_id": "PGINYpfhfX8",
+      "title": "How Does Static Electricity Work? ⚡ | Amazing Science Experiment #Shorts",
+      "channel": "J C BOSE SCHOOL",
+      "views": 1643,
+      "tags": [],
       "query": "amazing science facts for kids #shorts"
     },
     {
