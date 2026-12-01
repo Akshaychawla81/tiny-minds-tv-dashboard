@@ -2,10 +2,20 @@
   "channel": "Tiny Minds TV",
   "channel_url": "https://www.youtube.com/channel/UCExbCF8qTWh02gwafITxeQA",
   "schedule": "Daily at 9:00 AM IST",
-  "total_uploaded": 4,
-  "total_runs": 4,
-  "last_updated_ist": "2026-11-30 19:43:02 IST",
+  "total_uploaded": 5,
+  "total_runs": 5,
+  "last_updated_ist": "2026-12-01 12:16:16 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-01 12:16:15 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "Tiny Minds TV",
+      "video_id": "cTT2DdvVQng",
+      "shorts_url": "https://youtube.com/shorts/cTT2DdvVQng",
+      "title": "The Science of Brain Freeze! 🍦🧊 #Shorts #TinyMindsTV",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-11-30 19:43:02 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -49,118 +59,113 @@
   ],
   "trending_topics": [
     {
-      "video_id": "mbhMLhl-9Yg",
-      "title": "Everything You Know About Sugar is Wrong ⚠️ #parenting #myths #science",
-      "channel": "Body Logic",
-      "views": 33752,
+      "video_id": "CL59g-OIUEM",
+      "title": "Can Charging Cable Shock Your Child #shorts #ytshorts #science #facts #shock #electricity #children",
+      "channel": "IT'S NEXUS",
+      "views": 578101,
       "tags": [
-        "child psychology",
-        "sugar high",
-        "placebo",
-        "parenting",
-        "where is my mind",
-        "running up that hill",
-        "psychology facts",
-        "placebo live"
-      ],
-      "query": "kids science myth busted #shorts"
-    },
-    {
-      "video_id": "F2Y0wt2O-Zc",
-      "title": "Why daylight is the secret to healthy eyes #science #kidshealth",
-      "channel": "Body Logic",
-      "views": 29427,
-      "tags": [
-        "myopia",
-        "vision",
-        "optometrist",
-        "visionquest",
-        "avengers",
-        "fellowship",
-        "avengers doomsday",
-        "new rockstars"
-      ],
-      "query": "kids science myth busted #shorts"
-    },
-    {
-      "video_id": "2GcfD9xVwpQ",
-      "title": "🥚 Does Eating Eggs Cause Early Periods in Girls? | Early Puberty Myth Busted!",
-      "channel": "DrShadabX",
-      "views": 5363,
-      "tags": [
-        "Dr Shadab",
-        "amaze",
-        "android app",
-        "biology",
-        "does egg cause early periods",
-        "early puberty in girls",
-        "eggs and early puberty",
-        "eggs cause early periods"
-      ],
-      "query": "kids science myth busted #shorts"
-    },
-    {
-      "video_id": "M0HYsiFLQ8Y",
-      "title": "Does Sugar Make Kids Hyperactive? Science Says NO!",
-      "channel": "DBK official ",
-      "views": 1454,
-      "tags": [
-        "does sugar make kids hyper",
-        "kids hyperactive",
-        "myth busted",
-        "parenting myths",
-        "science explained",
-        "shorts",
-        "sugar myth"
-      ],
-      "query": "kids science myth busted #shorts"
-    },
-    {
-      "video_id": "hphAfEt4ZnY",
-      "title": "Five Second Rule!!  What Happens If You Drop a Snack? Myth BUSTED",
-      "channel": "Smarty Gantz",
-      "views": 1449,
-      "tags": [
-        "what happens if you drop your snack and grab it within five seconds",
-        "five second rule",
-        "5 second rule",
-        "is the five second rule true",
-        "is the 5 second rule real",
-        "five second rule myth",
-        "five second rule experiment",
-        "dropped food on the floor"
-      ],
-      "query": "kids science myth busted #shorts"
-    },
-    {
-      "video_id": "BbXljqiDx5E",
-      "title": "The 7-Year Gum Myth, Busted #shorts #science",
-      "channel": "Quixel Explains",
-      "views": 1444,
-      "tags": [],
-      "query": "kids science myth busted #shorts"
-    },
-    {
-      "video_id": "KIvgjj24jeo",
-      "title": "Does sugar make kids go wild?",
-      "channel": "Odd Records",
-      "views": 1272,
-      "tags": [
-        "myths",
-        "parenting",
+        "science facts",
+        "science shorts",
+        "electricity facts",
+        "electricity",
         "science",
         "shorts",
-        "sugar"
+        "ytshorts",
+        "facts"
       ],
-      "query": "kids science myth busted #shorts"
+      "query": "amazing science facts for kids #shorts"
     },
     {
-      "video_id": "ZywpXFBz7MA",
-      "title": "Coffee Does NOT Stunt Your Growth ☕ #shorts",
-      "channel": "StickTwist",
-      "views": 1224,
+      "video_id": "xWtnqTWSVLA",
+      "title": "Why Does Brain Freeze Happen? 🥶🍦 | Funny Science Facts for Kids | Bobby & Zippy #cartoon #brainykids",
+      "channel": "Funzo Toons World",
+      "views": 8871,
       "tags": [],
-      "query": "kids science myth busted #shorts"
+      "query": "amazing science facts for kids #shorts"
+    },
+    {
+      "video_id": "CRA5lluuMeI",
+      "title": "Why Does ICE Float on Water? 🧊😱 | Amazing Science Facts #shorts",
+      "channel": "WiggleGiggle Funzone TV",
+      "views": 2954,
+      "tags": [],
+      "query": "amazing science facts for kids #shorts"
+    },
+    {
+      "video_id": "aUDYyHRMtf0",
+      "title": "Why the Perfect Bridge Failed  #viral #shorts #shortvideo #history #didyouknow #funny #sciencefacts",
+      "channel": "StorySphere -English",
+      "views": 1912,
+      "tags": [
+        "engineering",
+        "bridge",
+        "expansion joint",
+        "thermal expansion",
+        "why bridges have gaps",
+        "ka thunk",
+        "physics",
+        "science facts"
+      ],
+      "query": "amazing science facts for kids #shorts"
+    },
+    {
+      "video_id": "m9RCiXg_bCY",
+      "title": "Tel Aur Paani Mix Kyun Nahi Hote? 🫗 Amazing Science Experiment for Kids #shorts#viral #youtubeshorts",
+      "channel": "little mind lantern",
+      "views": 1724,
+      "tags": [
+        "oil and water experiment",
+        "why oil and water don't mix",
+        "science experiments for kids",
+        "fun science for kids",
+        "educational shorts",
+        "little mind lantern",
+        "youtube shorts",
+        "polar and nonpolar molecules"
+      ],
+      "query": "amazing science facts for kids #shorts"
+    },
+    {
+      "video_id": "PGINYpfhfX8",
+      "title": "How Does Static Electricity Work? ⚡ | Amazing Science Experiment #Shorts",
+      "channel": "J C BOSE SCHOOL",
+      "views": 1644,
+      "tags": [],
+      "query": "amazing science facts for kids #shorts"
+    },
+    {
+      "video_id": "WTcaRYXx3mU",
+      "title": "Washing Machine Kapde Kaise Saaf Karti Hai? 😱 | Amazing Science #Shorts #sciencefacts",
+      "channel": "Actual Wise ",
+      "views": 1484,
+      "tags": [
+        "amazing science",
+        "clean",
+        "clean clothes",
+        "cleaning hacks",
+        "detergent action",
+        "detergent power",
+        "dry cleaning",
+        "earth"
+      ],
+      "query": "amazing science facts for kids #shorts"
+    },
+    {
+      "video_id": "fB8_VAbPHRI",
+      "title": "Why Do We Get Brain Freeze? 🥶 | Funny Science Facts for Kids! #scienceforkids",
+      "channel": "Yashaa upadhyay ",
+      "views": 1475,
+      "tags": [
+        "brain freeze facts for kids",
+        "science facts for kids",
+        "why do we get brain freeze",
+        "kids science facts",
+        "why do we get brain freeze?",
+        "brain freeze science",
+        "fun science facts kids",
+        "brain freeze facts"
+      ],
+      "query": "amazing science facts for kids #shorts"
     }
   ]
 }
