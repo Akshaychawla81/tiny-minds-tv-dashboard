@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 4:45 PM IST",
-  "total_uploaded": 6,
-  "total_runs": 6,
-  "last_updated_ist": "2026-12-01 13:07:24 IST",
+  "total_uploaded": 7,
+  "total_runs": 7,
+  "last_updated_ist": "2026-12-01 13:50:04 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-01 13:50:04 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "Bix2bxN541E",
+      "shorts_url": "https://youtube.com/shorts/Bix2bxN541E",
+      "title": "Is the 5-Second Rule REAL? 🍪 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-01 13:07:24 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -69,106 +79,118 @@
   ],
   "trending_topics": [
     {
-      "video_id": "ZPJe3qislSk",
-      "title": "Train Tracks: How Things Work 🚆 #DidYouKnow #shorts",
-      "channel": "AreyKaise?",
-      "views": 1737,
+      "video_id": "mbhMLhl-9Yg",
+      "title": "Everything You Know About Sugar is Wrong ⚠️ #parenting #myths #science",
+      "channel": "Body Logic",
+      "views": 33766,
       "tags": [
-        "AreyKaise",
-        "train tracks",
-        "engineering",
-        "science facts",
-        "how things work",
+        "child psychology",
+        "sugar high",
+        "placebo",
+        "parenting",
+        "where is my mind",
+        "running up that hill",
+        "psychology facts",
+        "placebo live"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "F2Y0wt2O-Zc",
+      "title": "Why daylight is the secret to healthy eyes #science #kidshealth",
+      "channel": "Body Logic",
+      "views": 29435,
+      "tags": [
+        "myopia",
+        "vision",
+        "optometrist",
+        "visionquest",
+        "avengers",
+        "fellowship",
+        "avengers doomsday",
+        "new rockstars"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "2GcfD9xVwpQ",
+      "title": "🥚 Does Eating Eggs Cause Early Periods in Girls? | Early Puberty Myth Busted!",
+      "channel": "DrShadabX",
+      "views": 5416,
+      "tags": [
+        "Dr Shadab",
+        "amaze",
+        "android app",
+        "biology",
+        "does egg cause early periods",
+        "early puberty in girls",
+        "eggs and early puberty",
+        "eggs cause early periods"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "M0HYsiFLQ8Y",
+      "title": "Does Sugar Make Kids Hyperactive? Science Says NO!",
+      "channel": "DBK official ",
+      "views": 1454,
+      "tags": [
+        "does sugar make kids hyper",
+        "kids hyperactive",
+        "myth busted",
+        "parenting myths",
+        "science explained",
+        "shorts",
+        "sugar myth"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "BbXljqiDx5E",
+      "title": "The 7-Year Gum Myth, Busted #shorts #science",
+      "channel": "Quixel Explains",
+      "views": 1444,
+      "tags": [],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "KIvgjj24jeo",
+      "title": "Does sugar make kids go wild?",
+      "channel": "Odd Records",
+      "views": 1272,
+      "tags": [
+        "myths",
+        "parenting",
+        "science",
+        "shorts",
+        "sugar"
+      ],
+      "query": "kids science myth busted #shorts"
+    },
+    {
+      "video_id": "PBwos-ZxQ5Y",
+      "title": "Myth #9: Sugar Does NOT Make Kids Hyper 🍬❌ #shorts",
+      "channel": "30 Sec Facs",
+      "views": 1252,
+      "tags": [
+        "30 sec facts",
         "did you know",
-        "why train tracks have no gaps",
-        "why dont train tracks have gaps"
+        "facts",
+        "funny",
+        "kids",
+        "myth busting",
+        "science",
+        "shorts"
       ],
-      "query": "how things work science for kids #shorts"
+      "query": "kids science myth busted #shorts"
     },
     {
-      "video_id": "QhPwmkjaRgM",
-      "title": "How Does a Washing Machine Clean Clothes? 🧺 | How Things Work | Science for Kids #shorts",
-      "channel": "KriShri.littleexplorers",
-      "views": 870,
+      "video_id": "ZywpXFBz7MA",
+      "title": "Coffee Does NOT Stunt Your Growth ☕ #shorts",
+      "channel": "StickTwist",
+      "views": 1224,
       "tags": [],
-      "query": "how things work science for kids #shorts"
-    },
-    {
-      "video_id": "ePT2grVXcrc",
-      "title": "Volcanoes and How They Work\\! 🌋 Science Explained for Kids #shorts",
-      "channel": "PixiClass",
-      "views": 39,
-      "tags": [
-        "volcano, what is a volcano, volcano eruption, how volcanoes work, magma and lava, difference between magma and lava, science for kids, kids learning, volcano for kids, earth science, simple science explained, educational videos for kids, volcano kya hota hai, volcano in urdu, volcano in hindi, science in urdu, science in hindi, pixiclass, pixi class, shorts, science shorts"
-      ],
-      "query": "how things work science for kids #shorts"
-    },
-    {
-      "video_id": "VYFj3ftojgs",
-      "title": "How Do Magnets Stick? 🧲 #shorts",
-      "channel": "WonderWorks Kids",
-      "views": 28,
-      "tags": [
-        "how do magnets stick",
-        "magnets for kids",
-        "how magnets work for kids",
-        "magnet science for kids",
-        "how things work for kids",
-        "science for kids",
-        "educational videos for kids",
-        "kids learning videos"
-      ],
-      "query": "how things work science for kids #shorts"
-    },
-    {
-      "video_id": "mjowa5saOII",
-      "title": "The Magic of Magnets! How Do They Work?| Science for Kids #shorts",
-      "channel": "Mia & Tia’s Panda Playhouse",
-      "views": 8,
-      "tags": [],
-      "query": "how things work science for kids #shorts"
-    },
-    {
-      "video_id": "kL_THhbmo4I",
-      "title": "Why Does Popcorn POP? 🍿 The Science Explained! #Shorts",
-      "channel": "𝙆𝙉𝙊𝙒𝙇𝙀𝘿𝙂𝙀 𝙄𝙎 𝙂𝙊𝘿",
-      "views": 4,
-      "tags": [
-        "Cooking science",
-        "Food science",
-        "Heat transfer",
-        "How it works",
-        "Science experiment",
-        "Science explained",
-        "Science facts",
-        "Science fun"
-      ],
-      "query": "how things work science for kids #shorts"
-    },
-    {
-      "video_id": "ynO9h21SOgk",
-      "title": "How Things Work & Everyday Science Quiz! 🌟 #Shorts",
-      "channel": "Little Quiz Club",
-      "views": 4,
-      "tags": [
-        "brain teasers for kids",
-        "educational video for kids",
-        "fun learning games",
-        "how things work & everyday science for kids",
-        "how things work & everyday science quiz",
-        "kids challenge",
-        "kids quiz",
-        "learn about how things work & everyday science"
-      ],
-      "query": "how things work science for kids #shorts"
-    },
-    {
-      "video_id": "Ls4QX05VtVg",
-      "title": "Fun Science Experiments for Kids! 🧪🦉🐉 #Shorts",
-      "channel": "Animo Verse",
-      "views": 0,
-      "tags": [],
-      "query": "how things work science for kids #shorts"
+      "query": "kids science myth busted #shorts"
     }
   ]
 }
