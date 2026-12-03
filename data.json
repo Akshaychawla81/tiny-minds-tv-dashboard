@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 4:45 PM IST",
-  "total_uploaded": 9,
-  "total_runs": 9,
-  "last_updated_ist": "2026-12-02 14:32:39 IST",
+  "total_uploaded": 10,
+  "total_runs": 10,
+  "last_updated_ist": "2026-12-03 18:55:13 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-03 18:55:13 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "rLPsTPCgmyM",
+      "shorts_url": "https://youtube.com/shorts/rLPsTPCgmyM",
+      "title": "Can Your Fingers EVER Actually Touch? 🤯 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-02 14:32:39 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -99,110 +109,117 @@
   ],
   "trending_topics": [
     {
-      "video_id": "I4h51_jIBUY",
-      "title": "The Biggest Camel Myth Busted! 🐪💧 #shorts #naturefacts #animalfact",
-      "channel": "Real__facts4ever",
-      "views": 430554,
+      "video_id": "-sbtuE8hcQk",
+      "title": "How to Actually Survive a Nuclear Bomb! ☢️🏠 #Earthinshell #ScienceFacts",
+      "channel": "Earth in Shell",
+      "views": 19034412,
+      "tags": [
+        "Earth in Shell",
+        "EarthinShell",
+        "World History",
+        "Geopolitics",
+        "Global News",
+        "Untold History",
+        "World Facts",
+        "History Explained"
+      ],
+      "query": "science facts #shorts"
+    },
+    {
+      "video_id": "GigzNhc3_N0",
+      "title": "Scientists Gave Humans a Sixth Finger!",
+      "channel": "Curiosity Clips",
+      "views": 17550044,
       "tags": [],
-      "query": "science myth busted #shorts"
+      "query": "science facts #shorts"
     },
     {
-      "video_id": "ohidgGphTJw",
-      "title": "Can Gold Body Paint Actually KILL YOU? #shorts #mythbusters #science",
-      "channel": "MythBustersVault",
-      "views": 131181,
-      "tags": [
-        "mythbusters",
-        "mythbusters jamie painted gold",
-        "adam savage",
-        "science experiments",
-        "mythbusters shorts"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "8qUx-BDEwuE",
-      "title": "Myth Busting #shorts",
-      "channel": "Aashish Patil ",
-      "views": 52805,
+      "video_id": "aQvq4ajH_oM",
+      "title": "Why Your Fingers Can Never Actually Touch 🫥#science #facts",
+      "channel": "MORGAR | Human History",
+      "views": 12783574,
       "tags": [],
-      "query": "science myth busted #shorts"
+      "query": "science facts #shorts"
     },
     {
-      "video_id": "_0Jfux4GRU8",
-      "title": "Don't Sleep Under a Tree 🤯  Myth or Science? #facts #shorts #ytshorts #youtubeshorts",
-      "channel": "Insight Xplained ",
-      "views": 41529,
+      "video_id": "bvPhAzbTDfI",
+      "title": "Death without pain | #shorts #facts  #science #documentary  #ytshorts",
+      "channel": "Meanwhile Mayank",
+      "views": 12158995,
       "tags": [
-        "sleeping under a tree myth",
-        "tree carbon dioxide night",
-        "plant respiration",
-        "plant respiration vs photosynthesis",
-        "oxygen carbon dioxide myth",
-        "sleeping under a tree dengerous",
-        "science myth busted",
-        "plant oxygen ar night"
+        "angithi jala kar sone se kya hota hai",
+        "angithi",
+        "angithi chulha",
+        "carbon monoxide",
+        "carbon monoxide poisoning",
+        "carbon monoxide poisoning in hindi",
+        "carbon monoxide poisoning symptoms",
+        "carbon monoxide kya hai"
       ],
-      "query": "science myth busted #shorts"
+      "query": "science facts #shorts"
     },
     {
-      "video_id": "f-ysuBD1OFw",
-      "title": "7 years in your stomach? Let’s bust this myth! #MedicalFacts #viral #Shorts #ChewingGum #HumanBody",
-      "channel": "Med by Mina",
-      "views": 33663,
-      "tags": [],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "uo_M-0C2oRc",
-      "title": "Can You Open an Airplane Exit Door Mid-Flight?  Cabin Pressure Myth Busted| #science #gaming #facts",
-      "channel": "Shorts Challenge",
-      "views": 30681,
+      "video_id": "rwI1Fv_j1AM",
+      "title": "Saap Katne Par Ye Sab Kyon? #shorts #ytshorts  #facts #science #documentary #factsinhindi",
+      "channel": "Meanwhile Mayank",
+      "views": 10977519,
       "tags": [
-        "#shorts",
-        "#tamilshorts",
-        "#mindgames",
-        "#facts",
-        "#science",
-        "#myths",
-        "#physics",
-        "#aviation"
+        "saap katne par kya hota hai",
+        "saap katne par kya kare",
+        "saap katne par konsa injection lagta hai",
+        "saanp ka zeher",
+        "jhaad phoonk",
+        "saap ka zeher kaise kaam karta hai",
+        "dry bite snake",
+        "cobra dry bite"
       ],
-      "query": "science myth busted #shorts"
+      "query": "science facts #shorts"
     },
     {
-      "video_id": "v0sGrYhCnmM",
-      "title": "What Happens If You Swallow Gum? 😱 7-Year Myth Busted! #Shorts",
-      "channel": "Mr.Curious",
-      "views": 12609,
+      "video_id": "jR4zV8q02Bk",
+      "title": "You Never Actually Touch Anything! 🤯 #QuantumPhysics #Science",
+      "channel": "Supreme Anand ",
+      "views": 10827145,
       "tags": [
-        "what happens if you swallow gum",
-        "what happens when you swallow gum",
-        "swallowing chewing gum",
-        "swallowed gum",
-        "chewing gum myth",
-        "7 year gum myth",
-        "does gum stay in your stomach for 7 years",
-        "gum digestion"
+        "You Never Actually Touch Anything! 🤯 #QuantumPhysics #Science",
+        "#QuantumPhysics",
+        "#Physics",
+        "#Science",
+        "#Atoms"
       ],
-      "query": "science myth busted #shorts"
+      "query": "science facts #shorts"
     },
     {
-      "video_id": "4rwRdH4E6xU",
-      "title": "What Happens If You Swallow Gum? 😱 (The 7-Year Myth)",
-      "channel": "TooniX",
-      "views": 12118,
+      "video_id": "JMgoqu7H89k",
+      "title": "४५°C की धूप में बिना Gap वाली Train की पटरी टेढ़ी क्यों नहीं होती? 😱 #shorts #shortsfeed",
+      "channel": "FACT RADAR",
+      "views": 10222192,
       "tags": [
-        "swallow gum",
-        "what happens if you swallow gum",
-        "gum 7 years myth",
-        "chewing gum myth",
-        "health myths",
-        "fun facts",
-        "did you know",
-        "science facts"
+        "why railway tracks dont buckle in heat hindi",
+        "gap between railway tracks in hindi",
+        "long welded rail indian railways hindi",
+        "switch expansion joint railway hindi",
+        "garmi mein rel ki patari tedhi kyon nahi hoti",
+        "fact radar shorts",
+        "railway engineering facts"
       ],
-      "query": "science myth busted #shorts"
+      "query": "science facts #shorts"
+    },
+    {
+      "video_id": "-qebUQtTtMY",
+      "title": "१३० KM की रफ़्तार में रगड़ खाकर भी Train का तार कटता क्यों नहीं? 😱 #shorts #shortsfeed",
+      "channel": "FACT RADAR",
+      "views": 9084145,
+      "tags": [
+        "why train overhead wire doesnt cut in hindi",
+        "train pantograph working in hindi",
+        "train ke upar ka tar kyon nahi ghista",
+        "zig zag overhead wire indian railways",
+        "train 25000 volt wire facts",
+        "fact radar shorts",
+        "railway engineering facts hindi"
+      ],
+      "query": "science facts #shorts"
     }
   ]
 }
