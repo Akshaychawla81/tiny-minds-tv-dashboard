@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 4:45 PM IST",
-  "total_uploaded": 10,
-  "total_runs": 10,
-  "last_updated_ist": "2026-12-03 18:55:13 IST",
+  "total_uploaded": 11,
+  "total_runs": 11,
+  "last_updated_ist": "2026-12-05 01:15:45 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-05 01:15:45 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "g9I0Sr3m2XE",
+      "shorts_url": "https://youtube.com/shorts/g9I0Sr3m2XE",
+      "title": "Can Broken Bones Actually Get STRONGER? 🦴 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-03 18:55:13 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -109,117 +119,95 @@
   ],
   "trending_topics": [
     {
-      "video_id": "-sbtuE8hcQk",
-      "title": "How to Actually Survive a Nuclear Bomb! ☢️🏠 #Earthinshell #ScienceFacts",
-      "channel": "Earth in Shell",
-      "views": 19034412,
-      "tags": [
-        "Earth in Shell",
-        "EarthinShell",
-        "World History",
-        "Geopolitics",
-        "Global News",
-        "Untold History",
-        "World Facts",
-        "History Explained"
-      ],
-      "query": "science facts #shorts"
-    },
-    {
       "video_id": "GigzNhc3_N0",
       "title": "Scientists Gave Humans a Sixth Finger!",
       "channel": "Curiosity Clips",
-      "views": 17550044,
+      "views": 18294715,
       "tags": [],
-      "query": "science facts #shorts"
+      "query": "human body facts #shorts"
     },
     {
-      "video_id": "aQvq4ajH_oM",
-      "title": "Why Your Fingers Can Never Actually Touch 🫥#science #facts",
-      "channel": "MORGAR | Human History",
-      "views": 12783574,
+      "video_id": "SmIjMaXFleo",
+      "title": "The Universe is Within us 🌌🥹 ( Proved ) | Kuldeep Singhaniaa #shorts",
+      "channel": "Kuldeep Singhania Shorts",
+      "views": 8488159,
       "tags": [],
-      "query": "science facts #shorts"
+      "query": "human body facts #shorts"
     },
     {
-      "video_id": "bvPhAzbTDfI",
-      "title": "Death without pain | #shorts #facts  #science #documentary  #ytshorts",
-      "channel": "Meanwhile Mayank",
-      "views": 12158995,
+      "video_id": "HCW-RUvLFW4",
+      "title": "Your Body Is Not Like You Think",
+      "channel": "Facts' Mine",
+      "views": 6993527,
       "tags": [
-        "angithi jala kar sone se kya hota hai",
-        "angithi",
-        "angithi chulha",
-        "carbon monoxide",
-        "carbon monoxide poisoning",
-        "carbon monoxide poisoning in hindi",
-        "carbon monoxide poisoning symptoms",
-        "carbon monoxide kya hai"
+        "Facts",
+        "Shorts facts",
+        "Body facts",
+        "Amazing facts",
+        "Facts mine"
       ],
-      "query": "science facts #shorts"
+      "query": "human body facts #shorts"
     },
     {
-      "video_id": "rwI1Fv_j1AM",
-      "title": "Saap Katne Par Ye Sab Kyon? #shorts #ytshorts  #facts #science #documentary #factsinhindi",
-      "channel": "Meanwhile Mayank",
-      "views": 10977519,
-      "tags": [
-        "saap katne par kya hota hai",
-        "saap katne par kya kare",
-        "saap katne par konsa injection lagta hai",
-        "saanp ka zeher",
-        "jhaad phoonk",
-        "saap ka zeher kaise kaam karta hai",
-        "dry bite snake",
-        "cobra dry bite"
-      ],
-      "query": "science facts #shorts"
+      "video_id": "3T3bmYbIYdA",
+      "title": "What If You Built A Horse With A Human Body!? 😳🐎 #shorts",
+      "channel": "House In Crisis",
+      "views": 5488795,
+      "tags": [],
+      "query": "human body facts #shorts"
     },
     {
-      "video_id": "jR4zV8q02Bk",
-      "title": "You Never Actually Touch Anything! 🤯 #QuantumPhysics #Science",
-      "channel": "Supreme Anand ",
-      "views": 10827145,
+      "video_id": "FWwa6E0WDgg",
+      "title": "What Happens When You Break a Bone? #Shorts",
+      "channel": "Mindvast",
+      "views": 4241106,
       "tags": [
-        "You Never Actually Touch Anything! 🤯 #QuantumPhysics #Science",
-        "#QuantumPhysics",
-        "#Physics",
-        "#Science",
-        "#Atoms"
+        "what happens when you break a bone",
+        "how does a broken bone heal",
+        "bone healing explained",
+        "fracture healing stages",
+        "why do you need a cast",
+        "do broken bones heal stronger",
+        "bone heals without a scar",
+        "callus bone"
       ],
-      "query": "science facts #shorts"
+      "query": "human body facts #shorts"
     },
     {
-      "video_id": "JMgoqu7H89k",
-      "title": "४५°C की धूप में बिना Gap वाली Train की पटरी टेढ़ी क्यों नहीं होती? 😱 #shorts #shortsfeed",
-      "channel": "FACT RADAR",
-      "views": 10222192,
+      "video_id": "GlT-y3OYrCs",
+      "title": "Is the Human Body a Temple of Gods? 😮 | Hindu Spiritual Story in Tamil",
+      "channel": "Divine Stories Tamil",
+      "views": 2764009,
       "tags": [
-        "why railway tracks dont buckle in heat hindi",
-        "gap between railway tracks in hindi",
-        "long welded rail indian railways hindi",
-        "switch expansion joint railway hindi",
-        "garmi mein rel ki patari tedhi kyon nahi hoti",
-        "fact radar shorts",
-        "railway engineering facts"
+        "Human Body Spiritual Story",
+        "Human Body Is Temple",
+        "Hindu Mythology",
+        "Hindu Gods",
+        "Hindu Spiritual Stories",
+        "Lord Vishnu",
+        "Lord Shiva",
+        "Lord Krishna"
       ],
-      "query": "science facts #shorts"
+      "query": "human body facts #shorts"
     },
     {
-      "video_id": "-qebUQtTtMY",
-      "title": "१३० KM की रफ़्तार में रगड़ खाकर भी Train का तार कटता क्यों नहीं? 😱 #shorts #shortsfeed",
-      "channel": "FACT RADAR",
-      "views": 9084145,
+      "video_id": "eS-He01EmmI",
+      "title": "Bina Paida Hue Baap Ka DNA Mila Is Bachche Mein 😱 | DNA Mystery #shorts",
+      "channel": "Brain Spark",
+      "views": 2727649,
+      "tags": [],
+      "query": "human body facts #shorts"
+    },
+    {
+      "video_id": "m29krZn7mzk",
+      "title": "Why Peel-Off Face Masks Are Hurting Your Skin! 😱 Skincare Reality #Shorts",
+      "channel": "Theorix",
+      "views": 2408179,
       "tags": [
-        "why train overhead wire doesnt cut in hindi",
-        "train pantograph working in hindi",
-        "train ke upar ka tar kyon nahi ghista",
-        "zig zag overhead wire indian railways",
-        "train 25000 volt wire facts",
-        "fact radar shorts",
-        "railway engineering facts hindi"
+        "why peel off face masks are bad for skin, peel off mask lagane ke nuksan, do peel off masks damage skin barrier, skincare mistakes face masks hindi, side effects of pulling peel off masks, skin redness and pain peel off mask, skin barrier stripping science",
+        "shorts, peel off mask, skincare, skin care facts, dermatologists, hindi facts, skin barrier, beauty mistakes, viral shorts"
       ],
-      "query": "science facts #shorts"
+      "query": "human body facts #shorts"
     }
   ]
 }
