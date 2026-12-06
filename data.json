@@ -4,7 +4,7 @@
   "schedule": "Daily at 4:45 PM IST",
   "total_uploaded": 13,
   "total_runs": 13,
-  "last_updated_ist": "2026-12-06 15:00:03 IST",
+  "last_updated_ist": "2026-12-06 23:18:22 IST",
   "uploads": [
     {
       "timestamp_ist": "2026-12-06 15:00:03 IST",
@@ -139,45 +139,77 @@
   ],
   "trending_topics": [
     {
-      "video_id": "AxewCFtA09I",
-      "title": "Pair Hilana Sahi Hai Ya Galat? #shorts  #facts #viral #science #ytshorts #documentary",
-      "channel": "Meanwhile Mayank",
-      "views": 3372442,
+      "video_id": "HCW-RUvLFW4",
+      "title": "Your Body Is Not Like You Think",
+      "channel": "Facts' Mine",
+      "views": 7203967,
       "tags": [
-        "pair hilana sahi hai ya galat",
-        "pair hilane se kya hota hai",
-        "baith ke pair hilane se kya hota hai",
-        "pair hilane ke fayde",
-        "पैर हिलाने के फायदे",
-        "पैर हिलाना",
-        "pair hilane ki aadat",
-        "pair hilane se kya nuksan hota hai"
+        "Facts",
+        "Shorts facts",
+        "Body facts",
+        "Amazing facts",
+        "Facts mine"
       ],
-      "query": "did you know human body #shorts"
+      "query": "human body weird facts #shorts"
     },
     {
-      "video_id": "fye-QtnF0W4",
-      "title": "Your Body Won't Let You Do These Things #shorts",
-      "channel": "Plorgo",
-      "views": 2341431,
-      "tags": [],
-      "query": "did you know human body #shorts"
+      "video_id": "14R1z2fgTZY",
+      "title": "10 Weird Human Body Facts That Sound Fake 🤯",
+      "channel": "Health Path",
+      "views": 552295,
+      "tags": [
+        "weird human body facts",
+        "facts that sound fake",
+        "human biology facts",
+        "sense of smell and memory",
+        "blood cell functions",
+        "skin renewal",
+        "heart facts",
+        "brain and sleep"
+      ],
+      "query": "human body weird facts #shorts"
     },
     {
-      "video_id": "iUgxQS8ML1U",
-      "title": "💇 Wie Stark Sind Deine Haare Wirklich? Sie Können Einen SUV Halten! 😱#shorts",
-      "channel": "Spark Soul ",
-      "views": 331215,
+      "video_id": "KBr6t_KYXwo",
+      "title": "7 Amazing Things Your Body Does While You Sleep! 😱 | Human Body Facts Tamil #shorts",
+      "channel": "BeHealthy",
+      "views": 521533,
       "tags": [],
-      "query": "did you know human body #shorts"
+      "query": "human body weird facts #shorts"
     },
     {
-      "video_id": "shhmXqb8sBo",
-      "title": "Placenta : The Organ That Baby Life",
-      "channel": "World Facty",
-      "views": 264171,
-      "tags": [],
-      "query": "did you know human body #shorts"
+      "video_id": "Kp-QizQXKyY",
+      "title": "The Tiny Thing In Your Throat That Keeps You From Choking #shorts #uvula",
+      "channel": "BroWait",
+      "views": 438968,
+      "tags": [
+        "what is uvula",
+        "biology",
+        "body facts",
+        "medical",
+        "facts",
+        "human body",
+        "interesting facts",
+        "3d medical animation"
+      ],
+      "query": "human body weird facts #shorts"
+    },
+    {
+      "video_id": "kaVNrZ-QscU",
+      "title": "5 Weird Things Your Body Does Every Day 🤯 | Human Body Facts",
+      "channel": "Health Path",
+      "views": 339889,
+      "tags": [
+        "weird human body facts",
+        "gross but true facts",
+        "things your body does",
+        "human biology",
+        "why we pass gas",
+        "skin cell renewal",
+        "why urine is yellow",
+        "gut bacteria"
+      ],
+      "query": "human body weird facts #shorts"
     }
   ]
 }
