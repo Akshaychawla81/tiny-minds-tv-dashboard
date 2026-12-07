@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 4:45 PM IST",
-  "total_uploaded": 13,
-  "total_runs": 13,
-  "last_updated_ist": "2026-12-06 23:18:22 IST",
+  "total_uploaded": 14,
+  "total_runs": 14,
+  "last_updated_ist": "2026-12-08 04:04:04 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-08 04:04:04 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "KiRr53u-dic",
+      "shorts_url": "https://youtube.com/shorts/KiRr53u-dic",
+      "title": "Can You Tickle Yourself? 🫵 #Shorts",
+      "privacy": "scheduled:2026-12-08T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-06 15:00:03 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -142,7 +152,7 @@
       "video_id": "HCW-RUvLFW4",
       "title": "Your Body Is Not Like You Think",
       "channel": "Facts' Mine",
-      "views": 7203967,
+      "views": 7310480,
       "tags": [
         "Facts",
         "Shorts facts",
@@ -156,7 +166,7 @@
       "video_id": "14R1z2fgTZY",
       "title": "10 Weird Human Body Facts That Sound Fake 🤯",
       "channel": "Health Path",
-      "views": 552295,
+      "views": 554477,
       "tags": [
         "weird human body facts",
         "facts that sound fake",
@@ -173,7 +183,7 @@
       "video_id": "KBr6t_KYXwo",
       "title": "7 Amazing Things Your Body Does While You Sleep! 😱 | Human Body Facts Tamil #shorts",
       "channel": "BeHealthy",
-      "views": 521533,
+      "views": 533533,
       "tags": [],
       "query": "human body weird facts #shorts"
     },
@@ -181,7 +191,7 @@
       "video_id": "Kp-QizQXKyY",
       "title": "The Tiny Thing In Your Throat That Keeps You From Choking #shorts #uvula",
       "channel": "BroWait",
-      "views": 438968,
+      "views": 440465,
       "tags": [
         "what is uvula",
         "biology",
@@ -195,10 +205,27 @@
       "query": "human body weird facts #shorts"
     },
     {
+      "video_id": "R0ImJZj7-Ag",
+      "title": "Human Blood Vessels: The Bizarre Way They Preserved Her Body! #shorts #youtubeshorts #ytshorts",
+      "channel": "Devine Facts",
+      "views": 364865,
+      "tags": [
+        "anatomy",
+        "biology",
+        "bizarre",
+        "bloodvessels",
+        "creepy",
+        "curiosity",
+        "didyouknow",
+        "discovery"
+      ],
+      "query": "human body weird facts #shorts"
+    },
+    {
       "video_id": "kaVNrZ-QscU",
       "title": "5 Weird Things Your Body Does Every Day 🤯 | Human Body Facts",
       "channel": "Health Path",
-      "views": 339889,
+      "views": 339897,
       "tags": [
         "weird human body facts",
         "gross but true facts",
