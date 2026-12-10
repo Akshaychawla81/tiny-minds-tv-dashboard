@@ -1,11 +1,21 @@
 {
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
-  "schedule": "Daily at 4:45 PM IST",
-  "total_uploaded": 16,
-  "total_runs": 16,
-  "last_updated_ist": "2026-12-10 05:28:36 IST",
+  "schedule": "Daily at 6:30 PM IST",
+  "total_uploaded": 17,
+  "total_runs": 17,
+  "last_updated_ist": "2026-12-11 00:59:19 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-11 00:59:19 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "NSfoSufiwBU",
+      "shorts_url": "https://youtube.com/shorts/NSfoSufiwBU",
+      "title": "Can You SNEEZE With Your Eyes Open? 😳 #Shorts",
+      "privacy": "scheduled:2026-12-11T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-10 05:28:36 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -167,34 +177,5 @@
       "status": "uploaded"
     }
   ],
-  "trending_topics": [
-    {
-      "video_id": "2tF0Iw7KQKs",
-      "title": "This Looks IMPOSSIBL  But Physics Says Otherwise! 🔥•THE SCIENCE IS CRAZY! 😮.",
-      "channel": "Factologyyyy",
-      "views": 896855,
-      "tags": [],
-      "query": "weird physics explained #shorts"
-    },
-    {
-      "video_id": "EtAifXIcUHA",
-      "title": "The Craziest Physics Experiments You Won't Believe! 🤯🔥",
-      "channel": "AniDoc",
-      "views": 525177,
-      "tags": [],
-      "query": "weird physics explained #shorts"
-    },
-    {
-      "video_id": "vwrqAnIse3I",
-      "title": "Viral satellite image with CRAZY pattern explained #shorts",
-      "channel": "Dr. Becky",
-      "views": 261796,
-      "tags": [
-        "dr beccy",
-        "astronomie",
-        "physiks"
-      ],
-      "query": "weird physics explained #shorts"
-    }
-  ]
+  "trending_topics": []
 }
