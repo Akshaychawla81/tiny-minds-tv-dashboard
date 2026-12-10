@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 17,
-  "total_runs": 17,
-  "last_updated_ist": "2026-12-11 00:59:19 IST",
+  "total_uploaded": 18,
+  "total_runs": 18,
+  "last_updated_ist": "2026-12-11 01:07:25 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-11 01:07:25 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "Yo4aN7TXdbQ",
+      "shorts_url": "https://youtube.com/shorts/Yo4aN7TXdbQ",
+      "title": "Try the GHOST ARM Challenge! 👻 #Shorts",
+      "privacy": "scheduled:2026-12-11T16:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-11 00:59:19 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -177,5 +187,121 @@
       "status": "uploaded"
     }
   ],
-  "trending_topics": []
+  "trending_topics": [
+    {
+      "video_id": "waEIrMP3OIY",
+      "title": "Khaane Se Dimaag Mein Keeda? #shorts #ytshorts #facts #science #documentary #factsinhindi",
+      "channel": "Unknown Science",
+      "views": 357627,
+      "tags": [
+        "tapeworm in brain explained",
+        "neurocysticercosis facts",
+        "cabbage worm brain myth busted",
+        "8 year old girl mri 100 cysts",
+        "why dying tapeworm causes seizures",
+        "epilepsy caused by tapeworm who",
+        "how to wash raw vegetables properly",
+        "medical science facts"
+      ],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "vGZBHoEbM7Q",
+      "title": "Daant Mein Keeda Sach Mein Hota Hai? #shorts #myth #facts #ytshorts #science #viral",
+      "channel": "Unknown Science",
+      "views": 185707,
+      "tags": [
+        "tooth worm myth busted",
+        "how cavities actually form",
+        "streptococcus mutans bacteria acid",
+        "does clove oil cure tooth decay",
+        "bread and rice cause cavities",
+        "fluoride reverses early tooth decay",
+        "dental science facts",
+        "human body biology"
+      ],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "Wb2hCP0S7bM",
+      "title": "చనిపోయాక జుట్టు, గోళ్లు నిజంగానే పెరుగుతాయా? 😱 | Shocking Science Fact #shorts",
+      "channel": "PB Decodes",
+      "views": 122456,
+      "tags": [
+        "telugu science facts",
+        "hair and nails after death telugu",
+        "chanipoyaka juttu gollu perugutaya",
+        "human body facts telugu",
+        "biology myths busted telugu",
+        "forensic science facts",
+        "telugu shorts",
+        "interesting facts in telugu"
+      ],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "0-yhRqEEdtE",
+      "title": "Does cracking your knuckles cause arthritis? #science #shorts #humanbody  #howitworks",
+      "channel": "Apogee",
+      "views": 31617,
+      "tags": [
+        "crackingknuckles",
+        "knucklecracking",
+        "humanbody",
+        "myth",
+        "shorts"
+      ],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "78w4LgQ5-X8",
+      "title": "Can a Potato and Battery Really Start a Fire? 😱 Real or Fake? #Shorts #experiment #scienceshorts",
+      "channel": "Fiztora",
+      "views": 29943,
+      "tags": [
+        "Fiztora",
+        "science experiments",
+        "fun science",
+        "mini experiments",
+        "easy experiments",
+        "DIY science",
+        "science shorts",
+        "experiment shorts"
+      ],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "BsCyjhlfhdo",
+      "title": "Tetanus Kya Sach Me Jang Se Hota Hai? #shorts #ytshorts #science #facts #documentary",
+      "channel": "Unknown Science",
+      "views": 27645,
+      "tags": [],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "ol3ethSscjE",
+      "title": "The Sugar Rush Is a Myth, and Moms Proved It #shorts",
+      "channel": "Flicksy Clips",
+      "views": 24102,
+      "tags": [
+        "sugar makes kids hyper",
+        "sugar rush myth",
+        "does sugar make kids hyper",
+        "sugar hyperactivity",
+        "sugar myth",
+        "myth busting",
+        "science facts",
+        "fun facts"
+      ],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "CkFX3MhwqnE",
+      "title": "What Happens If You Swallow Gum? (7 Years Myth BUSTED) #shorts",
+      "channel": "How It Clicks",
+      "views": 15999,
+      "tags": [],
+      "query": "science myth busted #shorts"
+    }
+  ]
 }
