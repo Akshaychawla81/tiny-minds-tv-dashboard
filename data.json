@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 18,
-  "total_runs": 18,
-  "last_updated_ist": "2026-12-11 01:07:25 IST",
+  "total_uploaded": 19,
+  "total_runs": 19,
+  "last_updated_ist": "2026-12-12 00:25:31 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-12 00:25:31 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "IbfhX4q1nnE",
+      "shorts_url": "https://youtube.com/shorts/IbfhX4q1nnE",
+      "title": "99% FAIL This Finger Test! 🖐️ #Shorts",
+      "privacy": "scheduled:2026-12-12T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-11 01:07:25 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -189,119 +199,96 @@
   ],
   "trending_topics": [
     {
-      "video_id": "waEIrMP3OIY",
-      "title": "Khaane Se Dimaag Mein Keeda? #shorts #ytshorts #facts #science #documentary #factsinhindi",
-      "channel": "Unknown Science",
-      "views": 357627,
-      "tags": [
-        "tapeworm in brain explained",
-        "neurocysticercosis facts",
-        "cabbage worm brain myth busted",
-        "8 year old girl mri 100 cysts",
-        "why dying tapeworm causes seizures",
-        "epilepsy caused by tapeworm who",
-        "how to wash raw vegetables properly",
-        "medical science facts"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "vGZBHoEbM7Q",
-      "title": "Daant Mein Keeda Sach Mein Hota Hai? #shorts #myth #facts #ytshorts #science #viral",
-      "channel": "Unknown Science",
-      "views": 185707,
-      "tags": [
-        "tooth worm myth busted",
-        "how cavities actually form",
-        "streptococcus mutans bacteria acid",
-        "does clove oil cure tooth decay",
-        "bread and rice cause cavities",
-        "fluoride reverses early tooth decay",
-        "dental science facts",
-        "human body biology"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "Wb2hCP0S7bM",
-      "title": "చనిపోయాక జుట్టు, గోళ్లు నిజంగానే పెరుగుతాయా? 😱 | Shocking Science Fact #shorts",
-      "channel": "PB Decodes",
-      "views": 122456,
-      "tags": [
-        "telugu science facts",
-        "hair and nails after death telugu",
-        "chanipoyaka juttu gollu perugutaya",
-        "human body facts telugu",
-        "biology myths busted telugu",
-        "forensic science facts",
-        "telugu shorts",
-        "interesting facts in telugu"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "0-yhRqEEdtE",
-      "title": "Does cracking your knuckles cause arthritis? #science #shorts #humanbody  #howitworks",
-      "channel": "Apogee",
-      "views": 31617,
-      "tags": [
-        "crackingknuckles",
-        "knucklecracking",
-        "humanbody",
-        "myth",
-        "shorts"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "78w4LgQ5-X8",
-      "title": "Can a Potato and Battery Really Start a Fire? 😱 Real or Fake? #Shorts #experiment #scienceshorts",
-      "channel": "Fiztora",
-      "views": 29943,
-      "tags": [
-        "Fiztora",
-        "science experiments",
-        "fun science",
-        "mini experiments",
-        "easy experiments",
-        "DIY science",
-        "science shorts",
-        "experiment shorts"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "BsCyjhlfhdo",
-      "title": "Tetanus Kya Sach Me Jang Se Hota Hai? #shorts #ytshorts #science #facts #documentary",
-      "channel": "Unknown Science",
-      "views": 27645,
+      "video_id": "_ROFkRL1spA",
+      "title": "99% fail the last🤯 #quiz #usa #humanbody #organs #shorts",
+      "channel": "GuezzTheQuiz",
+      "views": 14170,
       "tags": [],
-      "query": "science myth busted #shorts"
+      "query": "99% fail this human body test #shorts"
     },
     {
-      "video_id": "ol3ethSscjE",
-      "title": "The Sugar Rush Is a Myth, and Moms Proved It #shorts",
-      "channel": "Flicksy Clips",
-      "views": 24102,
+      "video_id": "lyIXZfl6_58",
+      "title": "99% People FAIL This Lungs Test!Can You?X#LungsChallenge #quiz #facts#lungresearch #lungdisease",
+      "channel": "TestYourHealth",
+      "views": 8130,
       "tags": [
-        "sugar makes kids hyper",
-        "sugar rush myth",
-        "does sugar make kids hyper",
-        "sugar hyperactivity",
-        "sugar myth",
-        "myth busting",
-        "science facts",
-        "fun facts"
+        "test your health",
+        "test your breath",
+        "test your body",
+        "usa public"
       ],
-      "query": "science myth busted #shorts"
+      "query": "99% fail this human body test #shorts"
     },
     {
-      "video_id": "CkFX3MhwqnE",
-      "title": "What Happens If You Swallow Gum? (7 Years Myth BUSTED) #shorts",
-      "channel": "How It Clicks",
-      "views": 15999,
+      "video_id": "z9IPJj7ZNXU",
+      "title": "🧬 Biology Quiz Challenge | 99% Fail! 😱#fyp #quiz #quizchallenge #99percentfail #science #biology",
+      "channel": "MD Vlog&Stories ",
+      "views": 6032,
       "tags": [],
-      "query": "science myth busted #shorts"
+      "query": "99% fail this human body test #shorts"
+    },
+    {
+      "video_id": "-SFBAd5QGd0",
+      "title": "99% FAIL This 30-Second Don't Blink Challenge! 👀⏱️ #shorts #challenge",
+      "channel": "X-Ray mind",
+      "views": 5672,
+      "tags": [
+        "Try not to blink challenge 30 seconds",
+        "what happens if you don't blink",
+        "human eye facts animation",
+        "cornea zero blood vessels",
+        "interactive youtube shorts challenge"
+      ],
+      "query": "99% fail this human body test #shorts"
+    },
+    {
+      "video_id": "tFh1Fvx9Dhg",
+      "title": "Human Body Quiz 🧠 | 99% Will Fail This Challenge! 😱 #fyp #shorts #onequestion #biology #geniuslevel",
+      "channel": "MD Vlog&Stories ",
+      "views": 5402,
+      "tags": [],
+      "query": "99% fail this human body test #shorts"
+    },
+    {
+      "video_id": "o25vuU4cMWw",
+      "title": "🧠 Human Body Quiz | 99% FAIL! 🔥 #Shorts #fyp #quiz #gk #biology #practicequestions #viral #like ok",
+      "channel": "MD Vlog&Stories ",
+      "views": 3940,
+      "tags": [],
+      "query": "99% fail this human body test #shorts"
+    },
+    {
+      "video_id": "2iEKpV-GQSU",
+      "title": "99% Fail This 5-Second Finger Lock Test 🖐️ #shorts)",
+      "channel": "MIND GLITCH OFFICIAL ",
+      "views": 2482,
+      "tags": [
+        "brain trap",
+        "ring finger trick",
+        "finger lock test",
+        "tendon trick",
+        "psychology",
+        "psychology facts",
+        "human body tricks",
+        "brain tricks"
+      ],
+      "query": "99% fail this human body test #shorts"
+    },
+    {
+      "video_id": "rK1SSelsMuw",
+      "title": "Don't Breathe Until 100%! 99% Fail This Test😱 #shorts",
+      "channel": "BODY IQ",
+      "views": 2289,
+      "tags": [
+        "hold your breath",
+        "challenge",
+        "lung capacity test",
+        "breath hold test",
+        "lung test, breathing challenge",
+        "can you hold your breath, lung health test,",
+        "breath test shorts, healthy lungs, how long can you hold your breath, oxygen test, lungs test challenge, fitness challenge, health test shorts"
+      ],
+      "query": "99% fail this human body test #shorts"
     }
   ]
 }
