@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 20,
-  "total_runs": 20,
-  "last_updated_ist": "2026-12-13 21:25:38 IST",
+  "total_uploaded": 21,
+  "total_runs": 21,
+  "last_updated_ist": "2026-12-13 22:23:19 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-13 22:23:19 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "3WBWwJfW7do",
+      "shorts_url": "https://youtube.com/shorts/3WBWwJfW7do",
+      "title": "Your Foot CAN'T Draw a 6! 🤯 #Shorts",
+      "privacy": "scheduled:2026-12-14T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-13 21:25:38 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -207,116 +217,5 @@
       "status": "uploaded"
     }
   ],
-  "trending_topics": [
-    {
-      "video_id": "HL78yrJD0Gc",
-      "title": "Try to Swallow With Your Mouth Open 😮 (You Can't) #Shorts",
-      "channel": "Hidden Science ",
-      "views": 9913,
-      "tags": [
-        "swallow with mouth open",
-        "can you swallow with your mouth open",
-        "swallowing trick",
-        "why swallowing is difficult",
-        "mouth wide open experiment",
-        "tongue and jaw anatomy",
-        "swallowing reflex",
-        "how swallowing works"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "UINV0Yt6-HU",
-      "title": "Try this nose trick right now 👃✨ #science #lifehacks #shorts",
-      "channel": "Anatomy Unveiled",
-      "views": 2751,
-      "tags": [
-        "jonathan bennion",
-        "lungs",
-        "institute of human anatomy",
-        "pharynx",
-        "ioha",
-        "bronchi",
-        "anatomy",
-        "medicine"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "bhei5S0UBQI",
-      "title": "What If Your Body Wouldn't Let You Do These 3 Things?",
-      "channel": "Serce",
-      "views": 1425,
-      "tags": [
-        "Biological constraints",
-        "Biological limits",
-        "Body facts",
-        "Body functions",
-        "Body limits",
-        "Body performance",
-        "Body science",
-        "Body science explained"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "-PgjuWftykk",
-      "title": "The Human Body Cannot Do These 3 Things 😂😳 #shorts",
-      "channel": "Zapsplained",
-      "views": 1350,
-      "tags": [
-        "did you know",
-        "science facts",
-        "things your body can't do",
-        "lick your elbow",
-        "ring finger trick",
-        "foot and hand trick",
-        "brain trick",
-        "body facts"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "fYqA8WfMehQ",
-      "title": "Can't Sleep? Try This Science-Backed Trick! 😴 #Shorts #facts #science #viral",
-      "channel": "BrainFactsNova",
-      "views": 1303,
-      "tags": [
-        "brain Facts Nova",
-        "facts",
-        "Can't Sleep? Do This!\"",
-        "science",
-        "science facts",
-        "shorts",
-        "human body facts",
-        "health facts"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "JLKxGo-ELgI",
-      "title": "Can Your Body Pass These 3 Tests?",
-      "channel": "Abdur Rahman",
-      "views": 1301,
-      "tags": [
-        "biology facts",
-        "body challenges",
-        "body facts",
-        "body limits",
-        "body science",
-        "body tricks",
-        "curious facts",
-        "fun facts"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "fsFOIrlDv68",
-      "title": "You See the World UPSIDE DOWN! 🤯HumanBody #BrainFacts #AmazingFacts #Science #Shorts",
-      "channel": "@learn with Amara ",
-      "views": 0,
-      "tags": [],
-      "query": "try this body trick science #shorts"
-    }
-  ]
+  "trending_topics": []
 }
