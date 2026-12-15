@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 23,
-  "total_runs": 23,
-  "last_updated_ist": "2026-12-14 23:42:24 IST",
+  "total_uploaded": 24,
+  "total_runs": 24,
+  "last_updated_ist": "2026-12-16 03:56:50 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-16 03:56:50 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "TxE-mf0bUCY",
+      "shorts_url": "https://youtube.com/shorts/TxE-mf0bUCY",
+      "title": "This Teaspoon Weighs More Than a Mountain! 📮 #Shorts",
+      "privacy": "scheduled:2026-12-16T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-13 22:58:52 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -237,5 +247,82 @@
       "status": "uploaded"
     }
   ],
-  "trending_topics": []
+  "trending_topics": [
+    {
+      "video_id": "HL78yrJD0Gc",
+      "title": "Try to Swallow With Your Mouth Open 😮 (You Can't) #Shorts",
+      "channel": "Hidden Science ",
+      "views": 10559,
+      "tags": [
+        "swallow with mouth open",
+        "can you swallow with your mouth open",
+        "swallowing trick",
+        "why swallowing is difficult",
+        "mouth wide open experiment",
+        "tongue and jaw anatomy",
+        "swallowing reflex",
+        "how swallowing works"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "UINV0Yt6-HU",
+      "title": "Try this nose trick right now 👃✨ #science #lifehacks #shorts",
+      "channel": "Anatomy Unveiled",
+      "views": 2758,
+      "tags": [
+        "jonathan bennion",
+        "lungs",
+        "institute of human anatomy",
+        "pharynx",
+        "ioha",
+        "bronchi",
+        "anatomy",
+        "medicine"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "fYqA8WfMehQ",
+      "title": "Can't Sleep? Try This Science-Backed Trick! 😴 #Shorts #facts #science #viral",
+      "channel": "BrainFactsNova",
+      "views": 1303,
+      "tags": [
+        "brain Facts Nova",
+        "facts",
+        "Can't Sleep? Do This!\"",
+        "science",
+        "science facts",
+        "shorts",
+        "human body facts",
+        "health facts"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "SRMCA5X_w5I",
+      "title": "Try this weird finger trick #shorts #science #tutorial",
+      "channel": "Technically True",
+      "views": 1289,
+      "tags": [
+        "floating finger illusion",
+        "third finger illusion",
+        "optical illusion",
+        "binocular vision",
+        "how eyes work",
+        "brain tricks",
+        "body tricks",
+        "science shorts"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "fsFOIrlDv68",
+      "title": "You See the World UPSIDE DOWN! 🤯HumanBody #BrainFacts #AmazingFacts #Science #Shorts",
+      "channel": "@learn with Amara ",
+      "views": 12,
+      "tags": [],
+      "query": "try this body trick science #shorts"
+    }
+  ]
 }
