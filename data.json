@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 24,
-  "total_runs": 24,
-  "last_updated_ist": "2026-12-16 03:56:50 IST",
+  "total_uploaded": 25,
+  "total_runs": 25,
+  "last_updated_ist": "2026-12-16 19:23:57 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-16 19:23:57 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "rt7lGTOw9Z0",
+      "shorts_url": "https://youtube.com/shorts/rt7lGTOw9Z0",
+      "title": "Your Head Is Older Than Your Feet! 🧠 #Shorts",
+      "privacy": "scheduled:2026-12-17T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-16 03:56:50 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -249,80 +259,83 @@
   ],
   "trending_topics": [
     {
-      "video_id": "HL78yrJD0Gc",
-      "title": "Try to Swallow With Your Mouth Open 😮 (You Can't) #Shorts",
-      "channel": "Hidden Science ",
-      "views": 10559,
-      "tags": [
-        "swallow with mouth open",
-        "can you swallow with your mouth open",
-        "swallowing trick",
-        "why swallowing is difficult",
-        "mouth wide open experiment",
-        "tongue and jaw anatomy",
-        "swallowing reflex",
-        "how swallowing works"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "UINV0Yt6-HU",
-      "title": "Try this nose trick right now 👃✨ #science #lifehacks #shorts",
-      "channel": "Anatomy Unveiled",
-      "views": 2758,
-      "tags": [
-        "jonathan bennion",
-        "lungs",
-        "institute of human anatomy",
-        "pharynx",
-        "ioha",
-        "bronchi",
-        "anatomy",
-        "medicine"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "fYqA8WfMehQ",
-      "title": "Can't Sleep? Try This Science-Backed Trick! 😴 #Shorts #facts #science #viral",
-      "channel": "BrainFactsNova",
-      "views": 1303,
-      "tags": [
-        "brain Facts Nova",
-        "facts",
-        "Can't Sleep? Do This!\"",
-        "science",
-        "science facts",
-        "shorts",
-        "human body facts",
-        "health facts"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "SRMCA5X_w5I",
-      "title": "Try this weird finger trick #shorts #science #tutorial",
-      "channel": "Technically True",
-      "views": 1289,
-      "tags": [
-        "floating finger illusion",
-        "third finger illusion",
-        "optical illusion",
-        "binocular vision",
-        "how eyes work",
-        "brain tricks",
-        "body tricks",
-        "science shorts"
-      ],
-      "query": "try this body trick science #shorts"
-    },
-    {
-      "video_id": "fsFOIrlDv68",
-      "title": "You See the World UPSIDE DOWN! 🤯HumanBody #BrainFacts #AmazingFacts #Science #Shorts",
-      "channel": "@learn with Amara ",
-      "views": 12,
+      "video_id": "X2wbpaqfsH8",
+      "title": "Goku's Super Saiyan Is Hiding In Your Eyes 👁️⚡ (Stare At The Dot)",
+      "channel": "PowerSci",
+      "views": 47168,
       "tags": [],
-      "query": "try this body trick science #shorts"
+      "query": "stare at this illusion science #shorts"
+    },
+    {
+      "video_id": "bT4wLb_rqX4",
+      "title": "Stare at the Dot for 20 Seconds… Then Look 👁️",
+      "channel": "Totally Hypothetical",
+      "views": 2821,
+      "tags": [],
+      "query": "stare at this illusion science #shorts"
+    },
+    {
+      "video_id": "YEYcfX_ybsI",
+      "title": "Why Does Your Face Look Strange in the Mirror? 😳 | The Illusion Explained #illusions #shorts",
+      "channel": "Shivraj",
+      "views": 1813,
+      "tags": [
+        "mirror illusion",
+        "strange face illusion",
+        "visual effects of staring",
+        "science explained",
+        "science explained, weird science facts, fascinating brain facts, neuroscience explained, psychology facts, science shorts, mystery shorts, educational shorts, mind blowing science, visual effects of staring, mirror gazing illusion, strange face phenomenon, viral science video",
+        "viral short"
+      ],
+      "query": "stare at this illusion science #shorts"
+    },
+    {
+      "video_id": "mzHTz0WW5-4",
+      "title": "Only some people can flip this 🌀 #shorts",
+      "channel": "IllusionShort",
+      "views": 1762,
+      "tags": [],
+      "query": "stare at this illusion science #shorts"
+    },
+    {
+      "video_id": "VAR5S9wqfsE",
+      "title": "Try to make it spin backwards 🔄 #shorts",
+      "channel": "IllusionShort",
+      "views": 1656,
+      "tags": [],
+      "query": "stare at this illusion science #shorts"
+    },
+    {
+      "video_id": "FJmKImFBFRE",
+      "title": "Stare at the Center… Watch the Yellow Dots Vanish 👀 #shorts",
+      "channel": "Round of Why",
+      "views": 1566,
+      "tags": [],
+      "query": "stare at this illusion science #shorts"
+    },
+    {
+      "video_id": "848oFbLS1mo",
+      "title": "Stare at the dot for 15 seconds 👁️",
+      "channel": "Cutaway",
+      "views": 1504,
+      "tags": [
+        "optical illusion",
+        "afterimage",
+        "illusion",
+        "stare at the dot",
+        "eye trick",
+        "brain science",
+        "cutaway"
+      ],
+      "query": "stare at this illusion science #shorts"
+    },
+    {
+      "video_id": "8ApLWfPWyI0",
+      "title": "The Impossible Color That Appears When You Stare at a Dot👁️ #space #gtamyths #didyouknow #loopunnity",
+      "channel": "Loop Unity",
+      "views": 1384,
+      "tags": [],
+      "query": "stare at this illusion science #shorts"
     }
   ]
 }
