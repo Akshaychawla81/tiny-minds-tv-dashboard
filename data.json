@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 25,
-  "total_runs": 25,
-  "last_updated_ist": "2026-12-17 14:33:10 IST",
+  "total_uploaded": 26,
+  "total_runs": 26,
+  "last_updated_ist": "2026-12-18 14:32:26 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-18 14:32:26 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "KhIBTNX1HPk",
+      "shorts_url": "https://youtube.com/shorts/KhIBTNX1HPk",
+      "title": "I Can Put A Hole Through Your Hand! 🚀 #Shorts",
+      "privacy": "scheduled:2026-12-18T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-16 19:23:57 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -257,5 +267,99 @@
       "status": "uploaded"
     }
   ],
-  "trending_topics": []
+  "trending_topics": [
+    {
+      "video_id": "ovIlmcjbuOs",
+      "title": "Potato + Battery Experiment Real or Fake? 😱🔥Amazing Science Experiment! #shorts #experiment #viral",
+      "channel": "Shivalex Lab Experiment ",
+      "views": 13838649,
+      "tags": [],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "UINV0Yt6-HU",
+      "title": "Try this nose trick right now 👃✨ #science #lifehacks #shorts",
+      "channel": "Anatomy Unveiled",
+      "views": 2759,
+      "tags": [
+        "jonathan bennion",
+        "lungs",
+        "institute of human anatomy",
+        "pharynx",
+        "ioha",
+        "bronchi",
+        "anatomy",
+        "medicine"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "SRMCA5X_w5I",
+      "title": "Try this weird finger trick #shorts #science #tutorial",
+      "channel": "Technically True",
+      "views": 1569,
+      "tags": [
+        "floating finger illusion",
+        "third finger illusion",
+        "optical illusion",
+        "binocular vision",
+        "how eyes work",
+        "brain tricks",
+        "body tricks",
+        "science shorts"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "fYqA8WfMehQ",
+      "title": "Can't Sleep? Try This Science-Backed Trick! 😴 #Shorts #facts #science #viral",
+      "channel": "BrainFactsNova",
+      "views": 1303,
+      "tags": [
+        "brain Facts Nova",
+        "facts",
+        "Can't Sleep? Do This!\"",
+        "science",
+        "science facts",
+        "shorts",
+        "human body facts",
+        "health facts"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "cSDZ2DtoARY",
+      "title": "Why Do You Get Hiccups? 😳 #facts #science #shorts  #didyouknow #whatif #animation #humanbody",
+      "channel": "Kartik Unfiltered ",
+      "views": 1170,
+      "tags": [
+        "why do we get hiccups",
+        "hiccups",
+        "how to stop hiccups",
+        "diaphragm",
+        "vocal cords",
+        "human body facts",
+        "3d animation",
+        "body science"
+      ],
+      "query": "try this body trick science #shorts"
+    },
+    {
+      "video_id": "gdSGonnFR7k",
+      "title": "Why Do Your Ears Pop on a Plane? ✈️👂    #science #shorts #humanbody  #health",
+      "channel": "Body Science Lab",
+      "views": 30,
+      "tags": [
+        "ears pop on plane",
+        "airplane ear",
+        "ear pressure flying",
+        "ear popping",
+        "how to pop your ears",
+        "ears blocked after flight",
+        "eustachian tube",
+        "eardrum pressure"
+      ],
+      "query": "try this body trick science #shorts"
+    }
+  ]
 }
