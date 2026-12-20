@@ -2,10 +2,30 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 26,
-  "total_runs": 26,
-  "last_updated_ist": "2026-12-18 14:32:26 IST",
+  "total_uploaded": 28,
+  "total_runs": 28,
+  "last_updated_ist": "2026-12-20 21:11:00 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-20 21:11:00 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "8BMiq3Fxw9M",
+      "shorts_url": "https://youtube.com/shorts/8BMiq3Fxw9M",
+      "title": "Draw a 6 with Your Foot! #Shorts",
+      "privacy": "scheduled:2026-12-21T13:00:00Z",
+      "status": "uploaded"
+    },
+    {
+      "timestamp_ist": "2026-12-20 20:57:49 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "tpPUoIzPGnY",
+      "shorts_url": "https://youtube.com/shorts/tpPUoIzPGnY",
+      "title": "Why Microwave Doors Have Tiny Holes! 🤯 #Shorts",
+      "privacy": "public",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-18 14:32:26 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -269,18 +289,10 @@
   ],
   "trending_topics": [
     {
-      "video_id": "ovIlmcjbuOs",
-      "title": "Potato + Battery Experiment Real or Fake? 😱🔥Amazing Science Experiment! #shorts #experiment #viral",
-      "channel": "Shivalex Lab Experiment ",
-      "views": 13838649,
-      "tags": [],
-      "query": "try this body trick science #shorts"
-    },
-    {
       "video_id": "UINV0Yt6-HU",
       "title": "Try this nose trick right now 👃✨ #science #lifehacks #shorts",
       "channel": "Anatomy Unveiled",
-      "views": 2759,
+      "views": 2762,
       "tags": [
         "jonathan bennion",
         "lungs",
@@ -297,7 +309,7 @@
       "video_id": "SRMCA5X_w5I",
       "title": "Try this weird finger trick #shorts #science #tutorial",
       "channel": "Technically True",
-      "views": 1569,
+      "views": 1626,
       "tags": [
         "floating finger illusion",
         "third finger illusion",
@@ -331,7 +343,7 @@
       "video_id": "cSDZ2DtoARY",
       "title": "Why Do You Get Hiccups? 😳 #facts #science #shorts  #didyouknow #whatif #animation #humanbody",
       "channel": "Kartik Unfiltered ",
-      "views": 1170,
+      "views": 1246,
       "tags": [
         "why do we get hiccups",
         "hiccups",
@@ -345,20 +357,11 @@
       "query": "try this body trick science #shorts"
     },
     {
-      "video_id": "gdSGonnFR7k",
-      "title": "Why Do Your Ears Pop on a Plane? ✈️👂    #science #shorts #humanbody  #health",
-      "channel": "Body Science Lab",
-      "views": 30,
-      "tags": [
-        "ears pop on plane",
-        "airplane ear",
-        "ear pressure flying",
-        "ear popping",
-        "how to pop your ears",
-        "ears blocked after flight",
-        "eustachian tube",
-        "eardrum pressure"
-      ],
+      "video_id": "wHabkzF6ovY",
+      "title": "Why Do We Get Goosebumps? Your Body’s Secret Trick! 😲 #rustyriddle #funny #shorts",
+      "channel": "Rusty Riddle",
+      "views": 39,
+      "tags": [],
       "query": "try this body trick science #shorts"
     }
   ]
