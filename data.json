@@ -4,7 +4,7 @@
   "schedule": "Daily at 6:30 PM IST",
   "total_uploaded": 28,
   "total_runs": 28,
-  "last_updated_ist": "2026-12-20 21:18:48 IST",
+  "last_updated_ist": "2026-12-21 15:24:10 IST",
   "uploads": [
     {
       "timestamp_ist": "2026-12-20 21:18:48 IST",
@@ -287,124 +287,5 @@
       "status": "uploaded"
     }
   ],
-  "trending_topics": [
-    {
-      "video_id": "_TqnqyqMaQg",
-      "title": "ఒక్క మెతుకు గాలి గొట్టంలోకి వెళ్తే ఏమవుతుంది? 😳 #teluguscience #humanbody",
-      "channel": "WhyKatha Telugu",
-      "views": 5817303,
-      "tags": [
-        "WhyKatha Telugu",
-        "WhyKatha",
-        "Telugu science",
-        "Telugu science shorts",
-        "human body facts in Telugu",
-        "Telugu facts",
-        "epiglottis Telugu",
-        "food in windpipe"
-      ],
-      "query": "what happens if human body #shorts"
-    },
-    {
-      "video_id": "USJb0c6Sqs4",
-      "title": "😱 மது அருந்தினால் வயிற்றுக்குள் என்ன நடக்கும்? | Alcohol Effects Inside Human Body | #Shorts",
-      "channel": "THERINDHUKOL 360",
-      "views": 2354547,
-      "tags": [],
-      "query": "what happens if human body #shorts"
-    },
-    {
-      "video_id": "n68tM-aSfBU",
-      "title": "What Happens When a Bee Stings You? #Shorts",
-      "channel": "Mindvast",
-      "views": 2089961,
-      "tags": [
-        "what happens when a bee stings you",
-        "bee sting",
-        "how to remove a bee stinger",
-        "why do bees die after stinging",
-        "bee stinger keeps pumping venom",
-        "bee sting swelling and itching",
-        "bee alarm pheromone banana",
-        "tweezers or fingernail bee sting"
-      ],
-      "query": "what happens if human body #shorts"
-    },
-    {
-      "video_id": "0l86kbn62fA",
-      "title": "What Alcohol Does Inside Your Body in the First Hour 🥃 (Second by Second)",
-      "channel": "Jessie🍃👣",
-      "views": 937392,
-      "tags": [],
-      "query": "what happens if human body #shorts"
-    },
-    {
-      "video_id": "tlr2gISF-IU",
-      "title": "What Happens When a Splinter Gets Stuck Inside Your Skin? 😳",
-      "channel": "Akaich ",
-      "views": 672288,
-      "tags": [
-        "splinter stuck in skin",
-        "what happens if you leave a splinter",
-        "splinter removal",
-        "wood splinter in finger",
-        "splinter under skin",
-        "deep splinter",
-        "infected splinter",
-        "immune system"
-      ],
-      "query": "what happens if human body #shorts"
-    },
-    {
-      "video_id": "-bY7z7_IMpc",
-      "title": "శరీరంలో నీళ్లు తగ్గితే ఏమవుతుంది? 😳 #teluguscience #humanbody",
-      "channel": "WhyKatha Telugu",
-      "views": 612202,
-      "tags": [
-        "WhyKatha Telugu",
-        "WhyKatha",
-        "WhyKathaTelugu",
-        "Telugu facts",
-        "Telugu science facts",
-        "human body facts in Telugu",
-        "health facts in Telugu",
-        "water importance"
-      ],
-      "query": "what happens if human body #shorts"
-    },
-    {
-      "video_id": "3zFwgHTnrhU",
-      "title": "Blood Donate Karne Ke Baad Body Mein Kya Hota Hai? 😳🩸 | 3D Medical Facts #shorts   #humanbody",
-      "channel": "Med_fact_3d Fm",
-      "views": 377589,
-      "tags": [
-        "blood donation",
-        "blood donation facts",
-        "what happens after blood donation",
-        "blood donation process",
-        "human body facts",
-        "blood regeneration",
-        "red blood cells",
-        "blood plasma"
-      ],
-      "query": "what happens if human body #shorts"
-    },
-    {
-      "video_id": "1Z9EmzK-gFI",
-      "title": "What Adrenaline Does to Your Body ⚡ (every stage is a sound)",
-      "channel": "Sound Labs",
-      "views": 324373,
-      "tags": [
-        "adrenaline",
-        "fight or flight",
-        "human body",
-        "math music",
-        "what adrenaline does to your body",
-        "adrenaline rush",
-        "fight or flight response",
-        "what happens when adrenaline kicks in"
-      ],
-      "query": "what happens if human body #shorts"
-    }
-  ]
+  "trending_topics": []
 }
