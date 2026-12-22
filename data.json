@@ -4,7 +4,7 @@
   "schedule": "Daily at 6:30 PM IST",
   "total_uploaded": 30,
   "total_runs": 30,
-  "last_updated_ist": "2026-12-22 14:08:09 IST",
+  "last_updated_ist": "2026-12-22 15:12:26 IST",
   "uploads": [
     {
       "timestamp_ist": "2026-12-22 14:08:09 IST",
@@ -307,85 +307,5 @@
       "status": "uploaded"
     }
   ],
-  "trending_topics": [
-    {
-      "video_id": "L4Bs4tA1vtk",
-      "title": "Geometry That Breaks Your Brain 💀 #math #shorts",
-      "channel": "OddMath",
-      "views": 1194633,
-      "tags": [],
-      "query": "optical illusion brain trick #shorts"
-    },
-    {
-      "video_id": "eujCT4wbk2Y",
-      "title": "Unforgettable 3D Tetris Magic Trick #shorts #asmr #oddlysatisfying #satisfying",
-      "channel": "Live Puzzle Fun",
-      "views": 1077820,
-      "tags": [
-        "3D Tetris",
-        "Tetris puzzle",
-        "3D puzzle",
-        "block puzzle",
-        "puzzle game",
-        "satisfying puzzle",
-        "oddly satisfying",
-        "ASMR puzzle"
-      ],
-      "query": "optical illusion brain trick #shorts"
-    },
-    {
-      "video_id": "8Dm5eEf9Pc8",
-      "title": "Stay Focused! 30-sec Eye Illusion Challenge😱👀 #opticalillusion #eyechallenge #shortsfeed",
-      "channel": "AuraMine",
-      "views": 518025,
-      "tags": [
-        "Auramine",
-        "AuraMine",
-        "Oramine",
-        "Auramin",
-        "auramine",
-        "Aura Mine",
-        "aura mine",
-        "psychology"
-      ],
-      "query": "optical illusion brain trick #shorts"
-    },
-    {
-      "video_id": "DbIn-T1v9VU",
-      "title": "Sigma Mind Trick Teacher 🧠😲 #physics #sigmaphysics #alberteinstein #shortsviral #shorts",
-      "channel": "THE BRAIN OF GALAXY ",
-      "views": 427364,
-      "tags": [
-        "physics",
-        "Sigma physics",
-        "mind Trick"
-      ],
-      "query": "optical illusion brain trick #shorts"
-    },
-    {
-      "video_id": "xctU03qaiME",
-      "title": "fakta menarik di balik ilusi wajah cekung #shorts #shortvideo",
-      "channel": "Abdi manaf AB",
-      "views": 303242,
-      "tags": [],
-      "query": "optical illusion brain trick #shorts"
-    },
-    {
-      "video_id": "eKFUu5CURDg",
-      "title": "Prime 3D Tetris Magic Trick #shorts #asmr #oddlysatisfying #satisfying",
-      "channel": "Live Puzzle Fun",
-      "views": 276257,
-      "tags": [
-        "3D Tetris",
-        "Tetris puzzle",
-        "3D puzzle",
-        "block puzzle",
-        "puzzle game",
-        "satisfying puzzle",
-        "oddly satisfying",
-        "ASMR puzzle"
-      ],
-      "query": "optical illusion brain trick #shorts"
-    }
-  ]
+  "trending_topics": []
 }
