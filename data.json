@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 34,
-  "total_runs": 34,
-  "last_updated_ist": "2026-12-27 15:11:45 IST",
+  "total_uploaded": 35,
+  "total_runs": 35,
+  "last_updated_ist": "2026-12-28 16:10:51 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-28 16:10:50 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "mWq6k2KR9yE",
+      "shorts_url": "https://youtube.com/shorts/mWq6k2KR9yE",
+      "title": "Why Onions REALLY Make You Cry! 🧅 #Shorts",
+      "privacy": "scheduled:2026-12-28T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-27 15:11:45 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -349,22 +359,45 @@
   ],
   "trending_topics": [
     {
+      "video_id": "-Ncy4hklapA",
+      "title": "How Many Cuts Does It Take to Reach Planck Length? #space #shorts #reach #cut",
+      "channel": "Cosmic Depths",
+      "views": 90359,
+      "tags": [
+        "Planck length, Planck scale, 336 cuts, tomato cutting, smallest length, smallest length in universe, quantum physics, quantum mechanics, physics facts, science facts, universe explained, scale of the universe, atom size, subatomic particles, particle physics, science shorts, educational shorts, space facts, mind blowing science"
+      ],
+      "query": "mind blowing scale facts #shorts"
+    },
+    {
       "video_id": "_hcl2ZYmlxo",
       "title": "Indian railway crazy facts 🤯 P-1 #facts #india #shorts",
       "channel": "Fact Orra",
-      "views": 69541,
+      "views": 73128,
       "tags": [
         "indian railways facts, indian railway, facts about indian railway, indian railways, facts about indian railways, railway shorts, railways of india, indian defense shorts, shorts, indian, short, india, railway facts, india railway facts., laws of indian railways, broken railway shorts, #shorts, indian railway day, indian railways gk, about indian railway, indian railway in monsoon, indian army short video"
       ],
       "query": "mind blowing scale facts #shorts"
     },
     {
-      "video_id": "-Ncy4hklapA",
-      "title": "How Many Cuts Does It Take to Reach Planck Length? #space #shorts #reach #cut",
-      "channel": "Cosmic Depths",
-      "views": 64920,
+      "video_id": "yFCRiB9NfTU",
+      "title": "अंतरिक्ष के बारे में आप जो कुछ भी जानते हैं, सब गलत है! 😱🚀 | Space Scale Facts in Hindi #shorts",
+      "channel": "Fact_by_kakashi ",
+      "views": 60228,
+      "tags": [],
+      "query": "mind blowing scale facts #shorts"
+    },
+    {
+      "video_id": "GC5cIA-gVpk",
+      "title": "You Can Fit Every Planet Between Earth and the Moon 🤯",
+      "channel": "Pradology",
+      "views": 45011,
       "tags": [
-        "Planck length, Planck scale, 336 cuts, tomato cutting, smallest length, smallest length in universe, quantum physics, quantum mechanics, physics facts, science facts, universe explained, scale of the universe, atom size, subatomic particles, particle physics, science shorts, educational shorts, space facts, mind blowing science"
+        "Earth Moon distance",
+        "planets between Earth and Moon",
+        "solar system facts",
+        "space distances",
+        "Uranus Neptune distance",
+        "pradology"
       ],
       "query": "mind blowing scale facts #shorts"
     },
@@ -372,7 +405,7 @@
       "video_id": "QcJmhe9Hx20",
       "title": "8 Mind-Blowing Animal Facts That Sound Unreal 🤯 #AnimalFacts #Wildlife  #WildAndWeird #Shorts",
       "channel": "Wild&Weird",
-      "views": 26378,
+      "views": 26381,
       "tags": [
         "animal facts",
         "wildlife facts",
@@ -386,19 +419,12 @@
       "query": "mind blowing scale facts #shorts"
     },
     {
-      "video_id": "B99lEWj0LEU",
-      "title": "Everything You Know About Space Is WRONG! 🤯 | Mind-Blowing Space Facts #Shorts",
-      "channel": "Arif Shahriar Ashu",
-      "views": 10254,
+      "video_id": "lib2xLk1cus",
+      "title": "5 Amazing Facts! 🤯 #Facts #FactNation #Shorts",
+      "channel": "FACT  NATION",
+      "views": 11546,
       "tags": [
-        "space facts",
-        "mind blowing space facts",
-        "solar system facts",
-        "universe facts",
-        "astronomy facts",
-        "interesting space facts",
-        "space explained",
-        "solar system explained"
+        "amazing facts, interesting facts, mind blowing facts, top 5 facts, Hindi facts, amazing facts in Hindi, random facts, unbelievable facts, knowledge, world facts, science facts, Fact Nation, facts shorts, YouTube shorts"
       ],
       "query": "mind blowing scale facts #shorts"
     },
@@ -423,7 +449,7 @@
       "video_id": "K2FB573Jdj0",
       "title": "How Small Are We in the Cosmic Scale? #shorts #earth #sun #december",
       "channel": "Curious Space",
-      "views": 5891,
+      "views": 5911,
       "tags": [
         "cosmic scale",
         "human to sun",
@@ -433,40 +459,6 @@
         "human size compared to sun",
         "how big is the sun",
         "scale of the universe"
-      ],
-      "query": "mind blowing scale facts #shorts"
-    },
-    {
-      "video_id": "FtYgArKg0RY",
-      "title": "Is this the biggest animal ever? 🐋 #shorts #facts #nature",
-      "channel": "Kaush",
-      "views": 3488,
-      "tags": [
-        "animal facts",
-        "biggest ever",
-        "blue whale",
-        "deep sea",
-        "giant whale",
-        "marine biology",
-        "marine life",
-        "nature"
-      ],
-      "query": "mind blowing scale facts #shorts"
-    },
-    {
-      "video_id": "QeIjj90kvVU",
-      "title": "Asia Poore Chand Se Bhi Bada Hai! 🤯 (True 3D Scale) #shorts",
-      "channel": "The Unseen 95",
-      "views": 3358,
-      "tags": [
-        "asia bigger than moon",
-        "asia vs moon size comparison",
-        "hinglish space facts",
-        "true scale earth moon",
-        "hindi science shorts",
-        "the unseen 95",
-        "space facts in hindi",
-        "3d animation shorts"
       ],
       "query": "mind blowing scale facts #shorts"
     }
