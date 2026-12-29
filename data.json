@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 35,
-  "total_runs": 35,
-  "last_updated_ist": "2026-12-28 16:10:51 IST",
+  "total_uploaded": 36,
+  "total_runs": 36,
+  "last_updated_ist": "2026-12-29 15:48:34 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-29 15:48:34 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "8di0OaJb6DQ",
+      "shorts_url": "https://youtube.com/shorts/8di0OaJb6DQ",
+      "title": "Why Golf Balls Are BUMPY! ⛳ #Shorts",
+      "privacy": "scheduled:2026-12-29T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-28 16:10:50 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -359,108 +369,54 @@
   ],
   "trending_topics": [
     {
-      "video_id": "-Ncy4hklapA",
-      "title": "How Many Cuts Does It Take to Reach Planck Length? #space #shorts #reach #cut",
-      "channel": "Cosmic Depths",
-      "views": 90359,
-      "tags": [
-        "Planck length, Planck scale, 336 cuts, tomato cutting, smallest length, smallest length in universe, quantum physics, quantum mechanics, physics facts, science facts, universe explained, scale of the universe, atom size, subatomic particles, particle physics, science shorts, educational shorts, space facts, mind blowing science"
-      ],
-      "query": "mind blowing scale facts #shorts"
-    },
-    {
-      "video_id": "_hcl2ZYmlxo",
-      "title": "Indian railway crazy facts 🤯 P-1 #facts #india #shorts",
-      "channel": "Fact Orra",
-      "views": 73128,
-      "tags": [
-        "indian railways facts, indian railway, facts about indian railway, indian railways, facts about indian railways, railway shorts, railways of india, indian defense shorts, shorts, indian, short, india, railway facts, india railway facts., laws of indian railways, broken railway shorts, #shorts, indian railway day, indian railways gk, about indian railway, indian railway in monsoon, indian army short video"
-      ],
-      "query": "mind blowing scale facts #shorts"
-    },
-    {
-      "video_id": "yFCRiB9NfTU",
-      "title": "अंतरिक्ष के बारे में आप जो कुछ भी जानते हैं, सब गलत है! 😱🚀 | Space Scale Facts in Hindi #shorts",
-      "channel": "Fact_by_kakashi ",
-      "views": 60228,
+      "video_id": "L4Bs4tA1vtk",
+      "title": "Geometry That Breaks Your Brain 💀 #math #shorts",
+      "channel": "OddMath",
+      "views": 1436670,
       "tags": [],
-      "query": "mind blowing scale facts #shorts"
+      "query": "optical illusion brain trick #shorts"
     },
     {
-      "video_id": "GC5cIA-gVpk",
-      "title": "You Can Fit Every Planet Between Earth and the Moon 🤯",
-      "channel": "Pradology",
-      "views": 45011,
-      "tags": [
-        "Earth Moon distance",
-        "planets between Earth and Moon",
-        "solar system facts",
-        "space distances",
-        "Uranus Neptune distance",
-        "pradology"
-      ],
-      "query": "mind blowing scale facts #shorts"
+      "video_id": "o-eAuPG-hn0",
+      "title": "4 Bars or 3 Bars?! 🤯👁️ This Optical Illusion Will Break Your Brain!",
+      "channel": "AbMinds",
+      "views": 804024,
+      "tags": [],
+      "query": "optical illusion brain trick #shorts"
     },
     {
-      "video_id": "QcJmhe9Hx20",
-      "title": "8 Mind-Blowing Animal Facts That Sound Unreal 🤯 #AnimalFacts #Wildlife  #WildAndWeird #Shorts",
-      "channel": "Wild&Weird",
-      "views": 26381,
+      "video_id": "YyukVD1DnJI",
+      "title": "YOUR BRAIN IS PLAYING TRICKS ON YOU! 🤯",
+      "channel": "Meanwhile Raunak",
+      "views": 405927,
       "tags": [
-        "animal facts",
-        "wildlife facts",
-        "amazing animal facts",
-        "crazy animal facts",
-        "blue whale facts",
-        "kangaroo facts",
-        "giraffe facts",
-        "wild and weird"
+        "#shorts",
+        "#motivational",
+        "#motivation",
+        "#success",
+        "#discipline",
+        "#mindset",
+        "#illusion",
+        "brain"
       ],
-      "query": "mind blowing scale facts #shorts"
+      "query": "optical illusion brain trick #shorts"
     },
     {
-      "video_id": "lib2xLk1cus",
-      "title": "5 Amazing Facts! 🤯 #Facts #FactNation #Shorts",
-      "channel": "FACT  NATION",
-      "views": 11546,
+      "video_id": "6J8Qda5Z80s",
+      "title": "Try This 30-Second Optical Illusion! Your Eyes Won't Believe It! 😵‍💫 #shorts",
+      "channel": "Sibtain Facts",
+      "views": 258396,
       "tags": [
-        "amazing facts, interesting facts, mind blowing facts, top 5 facts, Hindi facts, amazing facts in Hindi, random facts, unbelievable facts, knowledge, world facts, science facts, Fact Nation, facts shorts, YouTube shorts"
+        "optical illusion",
+        "optical illusion challenge",
+        "eye test",
+        "eye illusion",
+        "brain trick",
+        "visual illusion",
+        "moving pattern illusion",
+        "30 second challenge"
       ],
-      "query": "mind blowing scale facts #shorts"
-    },
-    {
-      "video_id": "cqvBxuJjKq8",
-      "title": "From a Tiny Cube to the Entire Universe! 🤯🌌 | Mind-Blowing Scale of the Universe #Universe #shorts",
-      "channel": "INFINITY HUB ALL TIME",
-      "views": 8774,
-      "tags": [
-        "universe",
-        "observable universe",
-        "size of the universe",
-        "scale of the universe",
-        "space facts",
-        "amazing science facts",
-        "mind blowing facts",
-        "cosmic scale"
-      ],
-      "query": "mind blowing scale facts #shorts"
-    },
-    {
-      "video_id": "K2FB573Jdj0",
-      "title": "How Small Are We in the Cosmic Scale? #shorts #earth #sun #december",
-      "channel": "Curious Space",
-      "views": 5911,
-      "tags": [
-        "cosmic scale",
-        "human to sun",
-        "human vs sun size comparison",
-        "size comparison universe",
-        "cosmic size comparison",
-        "human size compared to sun",
-        "how big is the sun",
-        "scale of the universe"
-      ],
-      "query": "mind blowing scale facts #shorts"
+      "query": "optical illusion brain trick #shorts"
     }
   ]
 }
