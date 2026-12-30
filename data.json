@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 36,
-  "total_runs": 36,
-  "last_updated_ist": "2026-12-29 15:48:34 IST",
+  "total_uploaded": 37,
+  "total_runs": 37,
+  "last_updated_ist": "2026-12-30 11:16:43 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-30 11:16:43 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "Z6Q1tteyw6Q",
+      "shorts_url": "https://youtube.com/shorts/Z6Q1tteyw6Q",
+      "title": "I Can Make You Feel Two Noses! 🚀 #Shorts",
+      "privacy": "scheduled:2026-12-30T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-29 15:48:34 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -369,54 +379,104 @@
   ],
   "trending_topics": [
     {
-      "video_id": "L4Bs4tA1vtk",
-      "title": "Geometry That Breaks Your Brain 💀 #math #shorts",
-      "channel": "OddMath",
-      "views": 1436670,
+      "video_id": "5DDCfbYxbM0",
+      "title": "Salt + Lemon on an Apple?! Wait for the end #shorts #experiment  #science#trending #viral #diy",
+      "channel": "Krish xperiment",
+      "views": 35733,
       "tags": [],
-      "query": "optical illusion brain trick #shorts"
+      "query": "science myth busted #shorts"
     },
     {
-      "video_id": "o-eAuPG-hn0",
-      "title": "4 Bars or 3 Bars?! 🤯👁️ This Optical Illusion Will Break Your Brain!",
-      "channel": "AbMinds",
-      "views": 804024,
+      "video_id": "fk2FFohLwmg",
+      "title": "Stop Believing This Egg Myth! 🥚❌ #shorts",
+      "channel": "Zango noshi",
+      "views": 31000,
       "tags": [],
-      "query": "optical illusion brain trick #shorts"
+      "query": "science myth busted #shorts"
     },
     {
-      "video_id": "YyukVD1DnJI",
-      "title": "YOUR BRAIN IS PLAYING TRICKS ON YOU! 🤯",
-      "channel": "Meanwhile Raunak",
-      "views": 405927,
+      "video_id": "nWW4186xvT8",
+      "title": "Pehle Murgi Aayi Ya Anda? 2010 UK Proof #shorts #facts",
+      "channel": "Mrspiven ",
+      "views": 21188,
       "tags": [
-        "#shorts",
-        "#motivational",
-        "#motivation",
-        "#success",
-        "#discipline",
-        "#mindset",
-        "#illusion",
-        "brain"
+        "pehle murgi aayi ya anda",
+        "murgi pehle aayi ya anda",
+        "chicken or egg which came first hindi",
+        "pehle murgi aayi ya anda science answer",
+        "oc-17 protein hindi",
+        "2010 chicken egg study",
+        "proto chicken evolution hindi",
+        "red junglefowl histordinosaur egg 30 crore saal"
       ],
-      "query": "optical illusion brain trick #shorts"
+      "query": "science myth busted #shorts"
     },
     {
-      "video_id": "6J8Qda5Z80s",
-      "title": "Try This 30-Second Optical Illusion! Your Eyes Won't Believe It! 😵‍💫 #shorts",
-      "channel": "Sibtain Facts",
-      "views": 258396,
+      "video_id": "r9uW-sQNsvM",
+      "title": "🔫 Kya car sach mein blast hoti hai?",
+      "channel": "Sumit D films",
+      "views": 17975,
+      "tags": [],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "zbqgAftpVRs",
+      "title": "Why Quicksand Won't Actually Swallow You! 🤯 #shorts #FactPulse3D #3DAnimation #Science",
+      "channel": "FactPulse 3D",
+      "views": 4877,
+      "tags": [],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "pbezpkoVSJU",
+      "title": "Everyone Gets Cockroaches and Radiation Wrong 🤯 #science #mythbusted #shorts",
+      "channel": "Space Frame",
+      "views": 4744,
       "tags": [
-        "optical illusion",
-        "optical illusion challenge",
-        "eye test",
-        "eye illusion",
-        "brain trick",
-        "visual illusion",
-        "moving pattern illusion",
-        "30 second challenge"
+        "radiation comparison",
+        "who survives radiation",
+        "lethal radiation dose",
+        "radiation in grays",
+        "cockroach radiation myth",
+        "human vs cockroach radiation",
+        "tardigrade radiation",
+        "bacterium radiation"
       ],
-      "query": "optical illusion brain trick #shorts"
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "Er8hNFI5ZuI",
+      "title": "Chewing Gum Nigal Liya Toh Kya Hoga? 😱 (7 Saal Myth Busted!) #stickmananimation #2danimation",
+      "channel": "Yellow Man",
+      "views": 4304,
+      "tags": [
+        "chewing gum nigal liya toh kya hoga",
+        "chewing gum 7 years myth",
+        "kya chewing gum pet mein chipak jata hai",
+        "swallowing gum facts in hindi",
+        "hinglish science shorts",
+        "2d stickman animation",
+        "animated explainer hindi",
+        "stomach acid vs chewing gum"
+      ],
+      "query": "science myth busted #shorts"
+    },
+    {
+      "video_id": "5TfkJEpm-h8",
+      "title": "The Biggest First Night Myth Exposed By Science! 😳 #sciencefacts #shorts #facts",
+      "channel": "Thinklet",
+      "views": 4278,
+      "tags": [
+        "Shorts",
+        "first night myth",
+        "suhagrat myth busted",
+        "who virginity test myth",
+        "body science",
+        "biology facts hindi",
+        "Thinklet",
+        "indian marriage myths"
+      ],
+      "query": "science myth busted #shorts"
     }
   ]
 }
