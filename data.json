@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 37,
-  "total_runs": 37,
-  "last_updated_ist": "2026-12-30 11:16:43 IST",
+  "total_uploaded": 38,
+  "total_runs": 38,
+  "last_updated_ist": "2026-12-30 15:40:02 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2026-12-30 15:40:02 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "zgMJLfaJ8jo",
+      "shorts_url": "https://youtube.com/shorts/zgMJLfaJ8jo",
+      "title": "You Can't Swallow 5 Times! ⚡ #Shorts",
+      "privacy": "scheduled:2026-12-30T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-30 11:16:43 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -13,7 +23,7 @@
       "video_id": "Z6Q1tteyw6Q",
       "shorts_url": "https://youtube.com/shorts/Z6Q1tteyw6Q",
       "title": "I Can Make You Feel Two Noses! 🚀 #Shorts",
-      "privacy": "scheduled:2026-12-30T13:00:00Z",
+      "privacy": "public",
       "status": "uploaded"
     },
     {
@@ -379,104 +389,62 @@
   ],
   "trending_topics": [
     {
-      "video_id": "5DDCfbYxbM0",
-      "title": "Salt + Lemon on an Apple?! Wait for the end #shorts #experiment  #science#trending #viral #diy",
-      "channel": "Krish xperiment",
-      "views": 35733,
-      "tags": [],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "fk2FFohLwmg",
-      "title": "Stop Believing This Egg Myth! 🥚❌ #shorts",
-      "channel": "Zango noshi",
-      "views": 31000,
-      "tags": [],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "nWW4186xvT8",
-      "title": "Pehle Murgi Aayi Ya Anda? 2010 UK Proof #shorts #facts",
-      "channel": "Mrspiven ",
-      "views": 21188,
-      "tags": [
-        "pehle murgi aayi ya anda",
-        "murgi pehle aayi ya anda",
-        "chicken or egg which came first hindi",
-        "pehle murgi aayi ya anda science answer",
-        "oc-17 protein hindi",
-        "2010 chicken egg study",
-        "proto chicken evolution hindi",
-        "red junglefowl histordinosaur egg 30 crore saal"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "r9uW-sQNsvM",
-      "title": "🔫 Kya car sach mein blast hoti hai?",
-      "channel": "Sumit D films",
-      "views": 17975,
-      "tags": [],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "zbqgAftpVRs",
-      "title": "Why Quicksand Won't Actually Swallow You! 🤯 #shorts #FactPulse3D #3DAnimation #Science",
-      "channel": "FactPulse 3D",
-      "views": 4877,
-      "tags": [],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "pbezpkoVSJU",
-      "title": "Everyone Gets Cockroaches and Radiation Wrong 🤯 #science #mythbusted #shorts",
-      "channel": "Space Frame",
-      "views": 4744,
-      "tags": [
-        "radiation comparison",
-        "who survives radiation",
-        "lethal radiation dose",
-        "radiation in grays",
-        "cockroach radiation myth",
-        "human vs cockroach radiation",
-        "tardigrade radiation",
-        "bacterium radiation"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "Er8hNFI5ZuI",
-      "title": "Chewing Gum Nigal Liya Toh Kya Hoga? 😱 (7 Saal Myth Busted!) #stickmananimation #2danimation",
-      "channel": "Yellow Man",
-      "views": 4304,
-      "tags": [
-        "chewing gum nigal liya toh kya hoga",
-        "chewing gum 7 years myth",
-        "kya chewing gum pet mein chipak jata hai",
-        "swallowing gum facts in hindi",
-        "hinglish science shorts",
-        "2d stickman animation",
-        "animated explainer hindi",
-        "stomach acid vs chewing gum"
-      ],
-      "query": "science myth busted #shorts"
-    },
-    {
-      "video_id": "5TfkJEpm-h8",
-      "title": "The Biggest First Night Myth Exposed By Science! 😳 #sciencefacts #shorts #facts",
-      "channel": "Thinklet",
-      "views": 4278,
+      "video_id": "zCFZ7-oi-Us",
+      "title": "How Your Body Stops Bleeding After a Cut",
+      "channel": "Body, Explained",
+      "views": 21371365,
       "tags": [
         "Shorts",
-        "first night myth",
-        "suhagrat myth busted",
-        "who virginity test myth",
-        "body science",
-        "biology facts hindi",
-        "Thinklet",
-        "indian marriage myths"
+        "HumanBody",
+        "BloodClotting",
+        "Anatomy",
+        "BodyExplained"
       ],
-      "query": "science myth busted #shorts"
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "OEh4wCNd-eM",
+      "title": "What Actually Happens When You Squeeze a Blackhead?",
+      "channel": "Beneath the Skin",
+      "views": 1758166,
+      "tags": [],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "X3kj_EL9hQQ",
+      "title": "What Happens If You Swallow Gum?",
+      "channel": "Bubu Basics",
+      "views": 644720,
+      "tags": [],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "MstGNZS8g0E",
+      "title": "இறந்த பிறகு நம்ம உடம்புக்கு என்ன நடக்கும்? 😳 | What Happens After Death? #Shorts",
+      "channel": "Ariviyal_Kathaigal",
+      "views": 531013,
+      "tags": [],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "MeuL4tRM960",
+      "title": "What Happens When Your Shoulder Pops Out? 🐿️ #shorts",
+      "channel": "Inside the Bod",
+      "views": 344873,
+      "tags": [],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "xzrgmJ-YQZY",
+      "title": "What Happens to Your Body after Burial? #shorts #humanbody #science",
+      "channel": "AstroNik",
+      "views": 275517,
+      "tags": [
+        "What happens to your body after burial",
+        "human body decomposition",
+        "stages of decomposition"
+      ],
+      "query": "what happens if human body #shorts"
     }
   ]
 }
