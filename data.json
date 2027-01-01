@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 39,
-  "total_runs": 39,
-  "last_updated_ist": "2026-12-31 15:30:26 IST",
+  "total_uploaded": 40,
+  "total_runs": 40,
+  "last_updated_ist": "2027-01-01 16:02:55 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2027-01-01 16:02:55 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "KivaLSGgQBI",
+      "shorts_url": "https://youtube.com/shorts/KivaLSGgQBI",
+      "title": "I Can Make You HEAR This Silent Video! 😱 #Shorts",
+      "privacy": "scheduled:2027-01-01T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2026-12-31 15:30:26 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -399,104 +409,30 @@
   ],
   "trending_topics": [
     {
-      "video_id": "gqWlqupIjgw",
-      "title": "Stare at This Ghost for 15 Seconds. #shorts #animation #science #illusionsvideo",
-      "channel": "WHAT IF X100",
-      "views": 8183,
-      "tags": [
-        "what if",
-        "what if your healing was 100x faster",
-        "super healing",
-        "healing factor",
-        "regeneration",
-        "superpowers",
-        "what if superpowers",
-        "superpower science"
-      ],
-      "query": "stare at this illusion science #shorts"
-    },
-    {
-      "video_id": "n3lltJrO6vs",
-      "title": "Stare at This Dot and Watch the Colors Disappear! 🤯 #shorts #illusion #science",
-      "channel": "MindParadoxx",
-      "views": 1685,
+      "video_id": "sz2beGahXEU",
+      "title": "Neil deGrasse Tyson Explains the Mind-Blowing Scale of Galaxies",
+      "channel": "The Overview ",
+      "views": 1124338,
       "tags": [],
-      "query": "stare at this illusion science #shorts"
+      "query": "mind blowing scale facts #shorts"
     },
     {
-      "video_id": "xoBho1bg088",
-      "title": "What Color Is Moving? Try This Optical Illusion Twice",
-      "channel": "WonderWire",
-      "views": 1433,
-      "tags": [],
-      "query": "stare at this illusion science #shorts"
-    },
-    {
-      "video_id": "B6GOgup8hkM",
-      "title": "Why Does Your Face Change When You Stare in the Mirror? 😳",
-      "channel": "Wait, Why?",
-      "views": 1370,
+      "video_id": "-Ncy4hklapA",
+      "title": "How Many Cuts Does It Take to Reach Planck Length? #space #shorts #reach #cut",
+      "channel": "Cosmic Depths",
+      "views": 441351,
       "tags": [
-        "strange face illusion",
-        "mirror illusion",
-        "mirror staring effect",
-        "why does your face change in the mirror",
-        "staring in the mirror",
-        "strange things in the mirror",
-        "mirror gazing",
-        "Caputo 2010 experiment"
+        "Planck length, Planck scale, 336 cuts, tomato cutting, smallest length, smallest length in universe, quantum physics, quantum mechanics, physics facts, science facts, universe explained, scale of the universe, atom size, subatomic particles, particle physics, science shorts, educational shorts, space facts, mind blowing science"
       ],
-      "query": "stare at this illusion science #shorts"
+      "query": "mind blowing scale facts #shorts"
     },
     {
-      "video_id": "q9Ro4VJ6UUo",
-      "title": "Stare at This Dot for 20 Seconds (Illusion) #Shorts",
-      "channel": "captain charan",
-      "views": 1278,
-      "tags": [
-        "negative afterimage",
-        "afterimage illusion",
-        "optical illusion test",
-        "stare at the dot",
-        "colors that aren't there",
-        "complementary colors afterimage",
-        "brain facts",
-        "eye tricks"
-      ],
-      "query": "stare at this illusion science #shorts"
-    },
-    {
-      "video_id": "E8Q7vhbrxS8",
-      "title": "Never Stare Into a Mirror in the Dark: The Strange-Face Illusion 🪞😱 #shorts",
-      "channel": "Glitch Lab Reels",
-      "views": 1179,
-      "tags": [
-        "Strange-Face Illusion",
-        "Giovanni Caputo 2010",
-        "staring in mirror in the dark",
-        "Bloody Mary psychology explained",
-        "mirror hallucination science",
-        "Troxler effect mirror",
-        "why faces warp in mirrors",
-        "creepy psychology experiments"
-      ],
-      "query": "stare at this illusion science #shorts"
-    },
-    {
-      "video_id": "uWs-NXj3ud4",
-      "title": "Who Shrinks the Moon After It Rises? 🌕 #Supermoon #Science #Shorts",
-      "channel": "Jake",
-      "views": 1084,
+      "video_id": "uTQiios-zUs",
+      "title": "Tallest Mountain in the Universe 😱 #shorts",
+      "channel": "BLivefactz",
+      "views": 256050,
       "tags": [],
-      "query": "stare at this illusion science #shorts"
-    },
-    {
-      "video_id": "mYHB9h27Lqg",
-      "title": "Stare at the Spiral, Then Look at Your Hand 🌀",
-      "channel": "Everyday Why",
-      "views": 1069,
-      "tags": [],
-      "query": "stare at this illusion science #shorts"
+      "query": "mind blowing scale facts #shorts"
     }
   ]
 }
