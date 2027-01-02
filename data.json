@@ -2,10 +2,20 @@
   "channel": "PopZap Science",
   "channel_url": "https://www.youtube.com/@popzapscience",
   "schedule": "Daily at 6:30 PM IST",
-  "total_uploaded": 40,
-  "total_runs": 40,
-  "last_updated_ist": "2027-01-01 16:02:55 IST",
+  "total_uploaded": 41,
+  "total_runs": 41,
+  "last_updated_ist": "2027-01-02 15:18:38 IST",
   "uploads": [
+    {
+      "timestamp_ist": "2027-01-02 15:18:37 IST",
+      "channel_id": "UCExbCF8qTWh02gwafITxeQA",
+      "channel_title": "PopZap Science ",
+      "video_id": "x3f6O8TV43s",
+      "shorts_url": "https://youtube.com/shorts/x3f6O8TV43s",
+      "title": "I Bet You Can't Make a Fist! 🤯 #Shorts",
+      "privacy": "scheduled:2027-01-02T13:00:00Z",
+      "status": "uploaded"
+    },
     {
       "timestamp_ist": "2027-01-01 16:02:55 IST",
       "channel_id": "UCExbCF8qTWh02gwafITxeQA",
@@ -409,30 +419,117 @@
   ],
   "trending_topics": [
     {
-      "video_id": "sz2beGahXEU",
-      "title": "Neil deGrasse Tyson Explains the Mind-Blowing Scale of Galaxies",
-      "channel": "The Overview ",
-      "views": 1124338,
-      "tags": [],
-      "query": "mind blowing scale facts #shorts"
-    },
-    {
-      "video_id": "-Ncy4hklapA",
-      "title": "How Many Cuts Does It Take to Reach Planck Length? #space #shorts #reach #cut",
-      "channel": "Cosmic Depths",
-      "views": 441351,
+      "video_id": "GelCljEAxMk",
+      "title": "There's A Hole In Your Eyelid 😳 #shorts #eyes #body #science #facts #didyouknow",
+      "channel": "Infotomy",
+      "views": 2982316,
       "tags": [
-        "Planck length, Planck scale, 336 cuts, tomato cutting, smallest length, smallest length in universe, quantum physics, quantum mechanics, physics facts, science facts, universe explained, scale of the universe, atom size, subatomic particles, particle physics, science shorts, educational shorts, space facts, mind blowing science"
+        "hole in your eyelid",
+        "tiny hole in eyelid",
+        "hole in eyelid near nose",
+        "lacrimal punctum",
+        "puncta",
+        "tear duct",
+        "tear ducts",
+        "where do tears come from"
       ],
-      "query": "mind blowing scale facts #shorts"
+      "query": "what happens if human body #shorts"
     },
     {
-      "video_id": "uTQiios-zUs",
-      "title": "Tallest Mountain in the Universe 😱 #shorts",
-      "channel": "BLivefactz",
-      "views": 256050,
+      "video_id": "OEh4wCNd-eM",
+      "title": "What Actually Happens When You Squeeze a Blackhead?",
+      "channel": "Beneath the Skin",
+      "views": 2025447,
       "tags": [],
-      "query": "mind blowing scale facts #shorts"
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "ORnWd-jupJk",
+      "title": "What Happens When You Pick a Scab",
+      "channel": "So That's Real",
+      "views": 1807125,
+      "tags": [
+        "what happens when you pick a scab",
+        "why do scabs itch",
+        "how scabs form",
+        "how wounds heal",
+        "picking scabs",
+        "blood clot",
+        "new skin",
+        "scraped knee"
+      ],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "xNxQKJBFB5M",
+      "title": "What Happens to Gum You Swallow?",
+      "channel": "Impossible Explained",
+      "views": 1288178,
+      "tags": [
+        "3d animation",
+        "gum",
+        "humanbody",
+        "science",
+        "science explained"
+      ],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "b4JVyCzhrWE",
+      "title": "O Que Acontece Se Engolir um DENTE? 😨",
+      "channel": "Ciência Explorada",
+      "views": 1234642,
+      "tags": [
+        "engolir um dente",
+        "o que acontece se engolir um dente",
+        "engoli um dente",
+        "engoli um dente e agora",
+        "engolir dente faz mal",
+        "dente engolido",
+        "engoli meu dente",
+        "dente no estômago"
+      ],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "CvJjWORrSo0",
+      "title": "what if humans had 3 legs ?",
+      "channel": "FARK",
+      "views": 867190,
+      "tags": [],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "5X_RdVMC240",
+      "title": "What if humans had the anatomy of an elephant? 🐘 #shorts #science #anatomy #animation #elephant",
+      "channel": "Slix Films",
+      "views": 617554,
+      "tags": [
+        "3d animation",
+        "comparative anatomy",
+        "elephant anatomy",
+        "elephant ears",
+        "elephant feet",
+        "elephant human",
+        "elephant skeleton",
+        "elephant trunk"
+      ],
+      "query": "what happens if human body #shorts"
+    },
+    {
+      "video_id": "AQE805Ir7sQ",
+      "title": "What Happens When You Swallow Gum?",
+      "channel": "You need to know",
+      "views": 578860,
+      "tags": [
+        "swallowed gum",
+        "chewing gum",
+        "digestive system",
+        "digestion",
+        "human anatomy",
+        "3D animation"
+      ],
+      "query": "what happens if human body #shorts"
     }
   ]
 }
